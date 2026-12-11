@@ -1299,7 +1299,7 @@ This document has the following sections:
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
 | [`amplified cdna NHash ID`](#amplified-cdna-nhash-id) | text | yes | — | NIMP generated globally unique identifier for Amplified cDNA |
-| [`project identifier`](#project-identifier) | integer | yes | — | NIMP database id for the project this amplified cDNA belongs to |
+| [`project identifier`](#amplified-cdna-project-identifier) | integer | yes | — | NIMP database id for the project this amplified cDNA belongs to |
 | [`amplified cDNA amplified quantity ng`](#amplified-cdna-amplified-quantity-ng) | float | no | amplified quantity ng | Amount of cDNA produced after cDNA amplification measured in nanograms |
 | [`amplified cDNA PCR cycles`](#amplified-cdna-pcr-cycles) | integer | no | cDNA amplification cycles | Number of PCR cycles used during cDNA amplification for this cDNA. |
 | [`amplified cDNA RNA amplification pass-fail`](#amplified-cdna-rna-amplification-pass-fail) | categorical | no | cDNA amplification pass-fail result | Pass or Fail result based on qualitative assessment of cDNA yield and size. |
@@ -1313,7 +1313,7 @@ This document has the following sections:
 |----------|------|----------|---------|-------------|
 | [`barcoded cell sample NHash ID`](#barcoded-cell-sample-nhash-id) | text | yes | — | NIMP generated globally unique identifier for a Barcoded Cell Sample |
 | [`barcoded cell sample number of expected cells`](#barcoded-cell-sample-number-of-expected-cells) | integer | no | — | Expected number of cells/nuclei of a barcoded_cell_sample that will be barcoded and available for sequencing. This is a … |
-| [`project identifier`](#project-identifier) | integer | yes | — | NIMP database id for the project this Barcoded Cell Sample belongs to |
+| [`project identifier`](#barcoded-cell-sample-project-identifier) | integer | yes | — | NIMP database id for the project this Barcoded Cell Sample belongs to |
 | [`barcoded cell sample port well`](#barcoded-cell-sample-port-well) | text | no | 10x chip port well | Specific position of the loaded port of the 10x chip. An Enriched or Dissociated Cell Sample is loaded into a port on a … |
 | [`barcoded cell input quantity count`](#barcoded-cell-input-quantity-count) | integer | no | — | Number of enriched or dissociated cells/nuclei going into the barcoding process. |
 | [`barcoded cell sample technique`](#barcoded-cell-sample-technique) | categorical | yes | — | Required standardized nomenclature to describe the general method used to barcode individual cells. This method (eg Mult… |
@@ -1330,7 +1330,7 @@ This document has the following sections:
 | [`dissociated cell sample NHash ID`](#dissociated-cell-sample-nhash-id) | text | yes | — | NIMP generated globally unique identifier for a Dissociated Cell Sample |
 | [`dissociated cell sample cell label barcode`](#dissociated-cell-sample-cell-label-barcode) | categorical | no | dissociated cell source barcode name | Name of oligo used in cell plexing. The oligo will tag allow separate dissociated cell samples to be combined downstream… |
 | [`dissociated cell sample cell prep type`](#dissociated-cell-sample-cell-prep-type) | categorical | no | cell prep type | The type of cell preparation. For example: Cells; Nuclei. This is a property of dissociated_cell_sample. |
-| [`project identifier`](#project-identifier) | integer | yes | — | NIMP database id of the project the dissociated cell sample is associated with |
+| [`project identifier`](#dissociated-cell-sample-project-identifier) | integer | yes | — | NIMP database id of the project the dissociated cell sample is associated with |
 | [`tissue NHash IDs`](#tissue-nhash-ids) | text | yes | — | NIMP generated globally unique identifier for upstream tissues |
 | [`patched cell structure`](#patched-cell-structure) | categorical | no | — | Ontological structure assigned to a single patched cell.  This is typically assigned and confirmed after imaging. |
 | [`dissociated cell sample project`](#dissociated-cell-sample-project) | categorical | yes | — | Dissociated Cell Sample Project |
@@ -1342,7 +1342,7 @@ This document has the following sections:
 |----------|------|----------|---------|-------------|
 | [`enriched cell sample NHash ID`](#enriched-cell-sample-nhash-id) | text | yes | — | NIMP generated globally unique identifier for an Enriched Cell Sample |
 | [`enriched cell sample cell label barcode`](#enriched-cell-sample-cell-label-barcode) | categorical | no | enriched cell source barcode name | Name of molecular barcode used to individual Enriched Cell Source to allow for pooling of Enriched Cell Sources before 1… |
-| [`project identifier`](#project-identifier) | integer | yes | — | NIMP database id for the project his Enriched Cell Sample is associated with |
+| [`project identifier`](#enriched-cell-sample-project-identifier) | integer | yes | — | NIMP database id for the project his Enriched Cell Sample is associated with |
 | [`enrichment population`](#enrichment-population) | text | no | — | Actual percentage of cells as a result of using set of fluorescent marker label(s) to enrich dissociated_cell_sample wit… |
 | [`histone modification marker`](#histone-modification-marker) | text | no | — | Histone modification marker antibodies (eg H3K27ac; H3K27me3; H3K9me3) used in conjunction with an Enriched Cell Source … |
 | [`enriched cell sample project`](#enriched-cell-sample-project) | categorical | yes | — | Enriched Cell Sample Project |
@@ -1356,7 +1356,7 @@ This document has the following sections:
 | [`library technique`](#library-technique) | categorical | yes | library method; library chemistry method | Standardized nomenclature to describe the library method used. This specifies the alignment method required for the libr… |
 | [`library r1/r2 index`](#library-r1/r2-index) | categorical | no | R1/R2 index name | Name of the pair of library indexes used for sequencing. Indexes allow libraries to be pooled together for sequencing. S… |
 | [`library source type`](#library-source-type) | categorical | no | — | The upstream resource type for library creation. Could be either Barcoded Cell Samples or Amplified cDNA |
-| [`project identifier`](#project-identifier) | integer | yes | — | NIMP database id for the project this Library is associated with |
+| [`project identifier`](#library-project-identifier) | integer | yes | — | NIMP database id for the project this Library is associated with |
 | [`library avg size bp`](#library-avg-size-bp) | integer | no | — | Average size of the library in terms of base pairs. This is used to calculate the molarity before pooling and sequencing… |
 | [`library concentration nm`](#library-concentration-nm) | float | no | — | Concentration of library in terms of nM (nMol/L). Number of molecules is needed for accurate pooling of the libraries an… |
 | [`library input ng`](#library-input-ng) | float | no | — | Amount of cDNA going into library construction in nanograms. |
@@ -1421,15 +1421,17 @@ This document has the following sections:
 <h5><code>amplified cdna NHash ID</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>01046de6-448d-4f50-a794-0a5ffb2bcf97</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RAIFQQ23</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NIMP generated globally unique identifier for Amplified cDNA</p>
 </div>
 
-<div id="project-identifier" class="field-detail">
+<div id="amplified-cdna-project-identifier" class="field-detail">
 <h5><code>project identifier</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9a55368b-3b12-47f3-a3cb-ee282c6d73ce</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GXWIXI56</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 </ul>
 <p>NIMP database id for the project this amplified cDNA belongs to</p>
@@ -1439,6 +1441,7 @@ This document has the following sections:
 <h5><code>amplified cDNA amplified quantity ng</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>0db79d05-8612-4896-b9d3-eb1558841449</code></li>
+<li><strong>NHash ID:</strong> <code>PD-TITIIC26</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> amplified quantity ng</li>
 <li><strong>Subsets:</strong> analysis</li>
@@ -1451,6 +1454,7 @@ This document has the following sections:
 <h5><code>amplified cDNA PCR cycles</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3827634c-3f8f-4760-b358-86ce4b030238</code></li>
+<li><strong>NHash ID:</strong> <code>PD-OKOKQD38</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Aliases:</strong> cDNA amplification cycles</li>
 <li><strong>Subsets:</strong> analysis</li>
@@ -1463,6 +1467,7 @@ This document has the following sections:
 <h5><code>amplified cDNA RNA amplification pass-fail</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>bc62bdb2-7dc8-4404-bb84-ce0bbcae59e5</code></li>
+<li><strong>NHash ID:</strong> <code>PD-XXXXFQ31</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> cDNA amplification pass-fail result</li>
 <li><strong>Subsets:</strong> analysis</li>
@@ -1475,6 +1480,7 @@ This document has the following sections:
 <h5><code>amplified cDNA percent cDNA longer than 400bp</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>8d150467-f69e-461c-b54c-bcfd22f581e5</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JJJJWD35</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> cDNA amplification percent cDNA greater than 400bp</li>
 <li><strong>Subsets:</strong> analysis</li>
@@ -1487,6 +1493,7 @@ This document has the following sections:
 <h5><code>amplified cdna project</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>20f516dc-ed4f-494e-9959-d01f286171fc</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GNGNEV39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Amplified cDNA Project</p>
@@ -1497,6 +1504,7 @@ This document has the following sections:
 <h5><code>amplified cdna lab</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>88b13d5b-3b06-4294-9b83-b4b615c6085e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ADADGX21</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Amplified cDNA Lab</p>
@@ -1509,6 +1517,7 @@ This document has the following sections:
 <h5><code>barcoded cell sample NHash ID</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b421ecfe-488e-4e87-bf4c-6d30aa5b06bb</code></li>
+<li><strong>NHash ID:</strong> <code>PD-BWBZRC24</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NIMP generated globally unique identifier for a Barcoded Cell Sample</p>
@@ -1518,6 +1527,7 @@ This document has the following sections:
 <h5><code>barcoded cell sample number of expected cells</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>f10e928d-5a2b-4943-af18-d8fe5d05528d</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ONONEV39</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Subsets:</strong> analysis</li>
 <li><strong>Range:</strong> 0 – —</li>
@@ -1525,10 +1535,11 @@ This document has the following sections:
 <p>Expected number of cells/nuclei of a barcoded_cell_sample that will be barcoded and available for sequencing. This is a derived number from &#x27;Barcoded cell input quantity count&#x27; that is dependent on the &quot;capture rate&quot; of the barcoding method. It is usually a calculated fraction of the &#x27;Barcoded cell input quantity count&#x27; going into the barcoding method.</p>
 </div>
 
-<div id="project-identifier" class="field-detail">
+<div id="barcoded-cell-sample-project-identifier" class="field-detail">
 <h5><code>project identifier</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9a55368b-3b12-47f3-a3cb-ee282c6d73ce</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GXHIXI56</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 </ul>
 <p>NIMP database id for the project this Barcoded Cell Sample belongs to</p>
@@ -1538,6 +1549,7 @@ This document has the following sections:
 <h5><code>barcoded cell sample port well</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>aca38100-d245-4be4-9be3-ba27192779fe</code></li>
+<li><strong>NHash ID:</strong> <code>PD-KJKJZK32</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 <li><strong>Aliases:</strong> 10x chip port well</li>
 <li><strong>Subsets:</strong> analysis</li>
@@ -1549,6 +1561,7 @@ This document has the following sections:
 <h5><code>barcoded cell input quantity count</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>aa534269-7c9b-4b63-b990-eea8cda56d0e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ZZZZWQ40</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Subsets:</strong> analysis</li>
 <li><strong>Range:</strong> 0 – —</li>
@@ -1560,6 +1573,7 @@ This document has the following sections:
 <h5><code>barcoded cell sample technique</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b2366423-b883-4b33-b036-a1e4707c32bd</code></li>
+<li><strong>NHash ID:</strong> <code>PD-TDTDDF25</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Required standardized nomenclature to describe the general method used to barcode individual cells. This method (eg Multiome; ATAConly; GEXonly) will be more general than the Library Method (which is specific for alignment) and could be used for general classification of Barcoded Cell Samples.</p>
@@ -1570,6 +1584,7 @@ This document has the following sections:
 <h5><code>barcoded cell sample tag local name</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>8877f8f0-3939-4062-84c9-414bdcdd04ca</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FOFEUU27</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 <li><strong>Subsets:</strong> analysis; tracking</li>
 </ul>
@@ -1580,6 +1595,7 @@ This document has the following sections:
 <h5><code>barcoded cell sample project</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b5f4485b-3700-460d-8455-016127783ccb</code></li>
+<li><strong>NHash ID:</strong> <code>PD-DZDZWQ40</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Barcoded Cell Sample Project</p>
@@ -1590,6 +1606,7 @@ This document has the following sections:
 <h5><code>barcoded cell sample lab</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>f73165f0-8540-4ed0-91fd-ff2ce946ebcb</code></li>
+<li><strong>NHash ID:</strong> <code>PD-WNWNYW22</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Barcoded Cell Sample Lab</p>
@@ -1600,6 +1617,7 @@ This document has the following sections:
 <h5><code>bcs alignment job ID</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>12ef6c0b-7db5-451f-8e84-a9fcd8086a2e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LKCLRC24</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>Barcoded Cell Sample Alignment QC Job ID</p>
@@ -1609,6 +1627,7 @@ This document has the following sections:
 <h5><code>barcoded cell sample alignment QC status</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>a0f07acd-df7c-4dce-9bdf-313ce84b4ead</code></li>
+<li><strong>NHash ID:</strong> <code>PD-BQFOEV39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Barcoded Cell Sample alignment QC status</p>
@@ -1621,6 +1640,7 @@ This document has the following sections:
 <h5><code>dissociated cell sample NHash ID</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9b18ee42-7e93-44f1-a1d3-f811eb3b777b</code></li>
+<li><strong>NHash ID:</strong> <code>PD-IDIDXT26</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NIMP generated globally unique identifier for a Dissociated Cell Sample</p>
@@ -1630,6 +1650,7 @@ This document has the following sections:
 <h5><code>dissociated cell sample cell label barcode</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>0c8628d0-809b-458c-b4b3-686131dceef8</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CFCFPS27</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> dissociated cell source barcode name</li>
 <li><strong>Subsets:</strong> analysis</li>
@@ -1642,6 +1663,7 @@ This document has the following sections:
 <h5><code>dissociated cell sample cell prep type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>baae4ac3-f959-4594-b943-3a82ec19bd34</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RELLGO26</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> cell prep type</li>
 <li><strong>Subsets:</strong> analysis; tracking</li>
@@ -1650,10 +1672,11 @@ This document has the following sections:
 <p><strong>Permissible values:</strong> <code>Yes</code></p>
 </div>
 
-<div id="project-identifier" class="field-detail">
+<div id="dissociated-cell-sample-project-identifier" class="field-detail">
 <h5><code>project identifier</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9a55368b-3b12-47f3-a3cb-ee282c6d73ce</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GXSGXI56</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 </ul>
 <p>NIMP database id of the project the dissociated cell sample is associated with</p>
@@ -1663,6 +1686,7 @@ This document has the following sections:
 <h5><code>tissue NHash IDs</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>8b10c5a7-a1c8-488f-9a7c-a80fd801db3c</code></li>
+<li><strong>NHash ID:</strong> <code>PD-YYTNDZ58</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NIMP generated globally unique identifier for upstream tissues</p>
@@ -1672,6 +1696,7 @@ This document has the following sections:
 <h5><code>patched cell structure</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>7636b4c8-12f6-4b33-bdc6-c2f1a3b1c953</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RCRCEV39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Ontological structure assigned to a single patched cell.  This is typically assigned and confirmed after imaging.</p>
@@ -1682,6 +1707,7 @@ This document has the following sections:
 <h5><code>dissociated cell sample project</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>80976c95-c329-496e-8c5b-f9d48b6cf189</code></li>
+<li><strong>NHash ID:</strong> <code>PD-BIBIQB42</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Dissociated Cell Sample Project</p>
@@ -1692,6 +1718,7 @@ This document has the following sections:
 <h5><code>dissociated cell sample lab</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b94f6f31-8ac0-40b5-861f-86c3112bf1b8</code></li>
+<li><strong>NHash ID:</strong> <code>PD-BGBGRC24</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Dissociated Cell Sample Lab</p>
@@ -1704,6 +1731,7 @@ This document has the following sections:
 <h5><code>enriched cell sample NHash ID</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>ba153086-53ce-48e5-a2ed-e355a0ff0cc3</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ETSJUU27</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NIMP generated globally unique identifier for an Enriched Cell Sample</p>
@@ -1713,6 +1741,7 @@ This document has the following sections:
 <h5><code>enriched cell sample cell label barcode</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>bdd5e2bf-c6fa-43e6-a5ac-6878fcf814d6</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CTCTTK28</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> enriched cell source barcode name</li>
 <li><strong>Subsets:</strong> alignment</li>
@@ -1721,10 +1750,11 @@ This document has the following sections:
 <p><strong>Permissible values:</strong> <code>Yes</code></p>
 </div>
 
-<div id="project-identifier" class="field-detail">
+<div id="enriched-cell-sample-project-identifier" class="field-detail">
 <h5><code>project identifier</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9a55368b-3b12-47f3-a3cb-ee282c6d73ce</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GXLIXI56</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 </ul>
 <p>NIMP database id for the project his Enriched Cell Sample is associated with</p>
@@ -1734,6 +1764,7 @@ This document has the following sections:
 <h5><code>enrichment population</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>875f1c70-f5aa-45e3-94b9-5e482f6c4830</code></li>
+<li><strong>NHash ID:</strong> <code>PD-TZTZPI37</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 <li><strong>Subsets:</strong> analysis</li>
 </ul>
@@ -1744,6 +1775,7 @@ This document has the following sections:
 <h5><code>histone modification marker</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>a2ef2228-e438-4260-95e5-22eb3b35b5a9</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ESESLW44</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>Histone modification marker antibodies (eg H3K27ac; H3K27me3; H3K9me3) used in conjunction with an Enriched Cell Source Barcode in order to combine multiple Enriched Cell Populations before Barcoded Cell Sample step for 10xMultiome method. Each of the Histone antibodies captures an essential part of the epigenome.</p>
@@ -1753,6 +1785,7 @@ This document has the following sections:
 <h5><code>enriched cell sample project</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>f59d224e-7732-4409-afb9-a9f502d0173b</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GIGICT43</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Enriched Cell Sample Project</p>
@@ -1763,6 +1796,7 @@ This document has the following sections:
 <h5><code>enriched cell sample lab</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>210cc89d-3b30-4d24-b870-3fa35fe64c2b</code></li>
+<li><strong>NHash ID:</strong> <code>PD-BGBGDF25</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Enriched Cell Sample Lab</p>
@@ -1775,6 +1809,7 @@ This document has the following sections:
 <h5><code>library NHash ID</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>f9466382-60f1-45ab-a107-c247531ff3dd</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LAGVFB34</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NIMP generated globally unique identifier for a Library</p>
@@ -1784,6 +1819,7 @@ This document has the following sections:
 <h5><code>library technique</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>7b60d59e-fdd7-4b27-a2d4-cae9b69103a6</code></li>
+<li><strong>NHash ID:</strong> <code>PD-AJAJCN35</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> library method; library chemistry method</li>
 <li><strong>Subsets:</strong> analysis; tracking; alignment</li>
@@ -1796,6 +1832,7 @@ This document has the following sections:
 <h5><code>library r1/r2 index</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>c94b5d8a-e92d-47af-8c0e-ea3b58be4d06</code></li>
+<li><strong>NHash ID:</strong> <code>PD-VLLMWZ60</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> R1/R2 index name</li>
 <li><strong>Subsets:</strong> analysis; tracking</li>
@@ -1808,16 +1845,18 @@ This document has the following sections:
 <h5><code>library source type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>5ce18f3d-0e4a-4843-aac6-2b8d3af51c87</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RKRKCN35</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>The upstream resource type for library creation. Could be either Barcoded Cell Samples or Amplified cDNA</p>
 <p><strong>Permissible values:</strong> <code>Yes</code></p>
 </div>
 
-<div id="project-identifier" class="field-detail">
+<div id="library-project-identifier" class="field-detail">
 <h5><code>project identifier</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9a55368b-3b12-47f3-a3cb-ee282c6d73ce</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GXVSXI56</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 </ul>
 <p>NIMP database id for the project this Library is associated with</p>
@@ -1827,6 +1866,7 @@ This document has the following sections:
 <h5><code>library avg size bp</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>f851eba9-56d1-4472-9d0c-d7f8bc33000a</code></li>
+<li><strong>NHash ID:</strong> <code>PD-VJVJLC46</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Subsets:</strong> analysis</li>
 <li><strong>Range:</strong> 0 – —</li>
@@ -1838,6 +1878,7 @@ This document has the following sections:
 <h5><code>library concentration nm</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>90805b3f-f380-4f23-b159-e7eaa0c8f052</code></li>
+<li><strong>NHash ID:</strong> <code>PD-DCDCLD43</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Range:</strong> 0 – —</li>
 </ul>
@@ -1848,6 +1889,7 @@ This document has the following sections:
 <h5><code>library input ng</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>e4d31d97-722d-4771-a0e4-e6062190f2c1</code></li>
+<li><strong>NHash ID:</strong> <code>PD-AFAFXP37</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Subsets:</strong> analysis</li>
 <li><strong>Range:</strong> 0 – —</li>
@@ -1859,6 +1901,7 @@ This document has the following sections:
 <h5><code>library prep pass-fail</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>6817ede2-7ead-402d-9dbc-131aca627c6c</code></li>
+<li><strong>NHash ID:</strong> <code>PD-QHQHQB42</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> library prep pass-fail result</li>
 <li><strong>Subsets:</strong> analysis</li>
@@ -1871,6 +1914,7 @@ This document has the following sections:
 <h5><code>library quantification fmol</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>4c09ada7-c116-48bc-8fb1-0dcf5c4b939a</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JYJYDK42</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Subsets:</strong> analysis</li>
 <li><strong>Range:</strong> 0 – —</li>
@@ -1882,6 +1926,7 @@ This document has the following sections:
 <h5><code>library quantification ng</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>318b2d3a-dae7-4c63-bfbb-93862b92f63e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-TNTNXP37</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Range:</strong> 0 – —</li>
 </ul>
@@ -1892,6 +1937,7 @@ This document has the following sections:
 <h5><code>library project</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>eb67d39c-2e42-4123-9ac5-71cb08791de4</code></li>
+<li><strong>NHash ID:</strong> <code>PD-PMPMPG50</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Project</p>
@@ -1902,6 +1948,7 @@ This document has the following sections:
 <h5><code>library lab</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b328bb86-d5de-421e-8b33-fa07fdd30f68</code></li>
+<li><strong>NHash ID:</strong> <code>PD-HXHXRI32</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Lab</p>
@@ -1914,6 +1961,7 @@ This document has the following sections:
 <h5><code>library aliquot local name</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>34191bad-d167-4335-8224-ade897d3728e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-XCXCCC35</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 <li><strong>Aliases:</strong> library aliquot label</li>
 <li><strong>Subsets:</strong> analysis; tracking; alignment</li>
@@ -1925,6 +1973,7 @@ This document has the following sections:
 <h5><code>library aliquot NHash ID</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3db64dfd-6576-41de-8235-243691238fb2</code></li>
+<li><strong>NHash ID:</strong> <code>PD-BVBVFB34</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NIMP generated globally unique identifier for a Library Aliquot. This NHash id is a concatenation of the NHash ids of the corresponding Library and the Library Pool.</p>
@@ -1934,6 +1983,7 @@ This document has the following sections:
 <h5><code>sequencing result date</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>529393f3-ca97-4726-8a22-b1b2284ab30e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GKGKJU42</code></li>
 <li><strong>Data Type:</strong> <code>date</code></li>
 </ul>
 <p>The date of sequencing results for the Library Aliquot as reported by the Sequencing Center</p>
@@ -1943,6 +1993,7 @@ This document has the following sections:
 <h5><code>library aliquot sequencing result status</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>7d6a2e23-efed-4918-98a8-7b9beca99636</code></li>
+<li><strong>NHash ID:</strong> <code>PD-QPQPLO49</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>The status of the sequencing results for the Library Aliquot as reported by the Sequencing Center</p>
@@ -1953,6 +2004,7 @@ This document has the following sections:
 <h5><code>fastq file alignment status</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>834a0e66-fd81-4d9c-b379-146372c3a629</code></li>
+<li><strong>NHash ID:</strong> <code>PD-KRKRCT43</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Subsets:</strong> alignment</li>
 </ul>
@@ -1964,6 +2016,7 @@ This document has the following sections:
 <h5><code>library aliquot fastq file size in TB</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9ad18a13-465d-44c6-9274-4a2e007150be</code></li>
+<li><strong>NHash ID:</strong> <code>PD-OHOHXO32</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 </ul>
 <p>Library Aliquot FASTQ File Size in TB</p>
@@ -1973,6 +2026,7 @@ This document has the following sections:
 <h5><code>library aliquot project</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>c972ebc0-bb1f-4124-b69c-8db7b28ef8b7</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JGJGPG50</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Aliquot Project</p>
@@ -1983,6 +2037,7 @@ This document has the following sections:
 <h5><code>library aliquot lab</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>1c4ca594-b465-4bc9-be3b-2da4f2fce4ea</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GHGHRI32</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Aliquot Lab</p>
@@ -1993,6 +2048,7 @@ This document has the following sections:
 <h5><code>alignment QC status</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>83dcf584-00c8-48a2-8bda-c360100e7cb3</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RPKJLO49</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Aliquot Alignment QC Status</p>
@@ -2003,6 +2059,7 @@ This document has the following sections:
 <h5><code>NeMO aliquot fastq public URL</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>4c24ea68-c861-4329-9fbd-179de9c63444</code></li>
+<li><strong>NHash ID:</strong> <code>PD-DADALW44</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NeMO Aliquot Fastq Public URL</p>
@@ -2012,6 +2069,7 @@ This document has the following sections:
 <h5><code>NeMO aliquot fastq gcp URL</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>7e4711cd-641c-4d8b-9431-8c00c3c56fc5</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FWFWLW44</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NeMO Aliquot Fastq GCP URL</p>
@@ -2021,6 +2079,7 @@ This document has the following sections:
 <h5><code>aliquot alignment job ID</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>7ab5aa8f-297a-4471-9ddd-291a3bbbce0c</code></li>
+<li><strong>NHash ID:</strong> <code>PD-MVIZFB34</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>Library Aliquot Alignment QC Job ID</p>
@@ -2030,6 +2089,7 @@ This document has the following sections:
 <h5><code>library aliquot QC last updated date</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>61a19053-9b68-43b5-ab8c-3d620f3233b7</code></li>
+<li><strong>NHash ID:</strong> <code>PD-URJANM35</code></li>
 <li><strong>Data Type:</strong> <code>date</code></li>
 </ul>
 <p>Library Aliquot QC last updated date</p>
@@ -2039,6 +2099,7 @@ This document has the following sections:
 <h5><code>aliquot alignment QC uploaded date</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>c0509f07-e68a-49cf-90a4-19be987302ff</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CBCBBY24</code></li>
 <li><strong>Data Type:</strong> <code>date</code></li>
 </ul>
 <p>Library Aliquot alignment QC uploaded date</p>
@@ -2048,6 +2109,7 @@ This document has the following sections:
 <h5><code>aliquot QC total reads</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>33a3e1e3-9fc1-45bd-95ee-6649d64dbfbe</code></li>
+<li><strong>NHash ID:</strong> <code>PD-QXXAKR49</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 </ul>
 <p>Library Aliquot QC total reads</p>
@@ -2059,6 +2121,7 @@ This document has the following sections:
 <h5><code>sequencing center ID</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>ea95bdad-a450-464f-ac5f-b707be243342</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ZVNXTM45</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>NIMP id for the Sequencing Center this Library Package will be sent to.</p>
@@ -2071,6 +2134,7 @@ This document has the following sections:
 <h5><code>library pool NHash ID</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9dfdce26-643a-4e1d-8d47-8f418628c893</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LAQLFB34</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>NIMP generated globally unique identifier for a Library Pool</p>
@@ -2080,6 +2144,7 @@ This document has the following sections:
 <h5><code>library pool tube barcode</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>da02a0ee-9abf-45ef-abb1-981f1aaba6b2</code></li>
+<li><strong>NHash ID:</strong> <code>PD-KNKNCC35</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 <li><strong>Aliases:</strong> SeqCore library pool tube barcode</li>
 <li><strong>Subsets:</strong> analysis; tracking</li>
@@ -2091,6 +2156,7 @@ This document has the following sections:
 <h5><code>flowcell</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>4c8d7ac8-d3e3-4177-a93d-18ec2302c392</code></li>
+<li><strong>NHash ID:</strong> <code>PD-MOMODO36</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>The Flowcell is a unique identifer of the sequencing cartridge (provided by the sequencing instrument manufacturer) used and consumed when sequencing Library Pools on an Illumina sequencing instrument.  A flowcell can be different sizes with different number of lanes.  The flowcell size determines the number of total reads it will produce.  Typically one Flowcell is used to run one Library Pool across all lanes.  Multiple pools can be run on a single flowcell as long as the pools are partitioned onto separate lanes of the flowcell.  Each lane from a flowcell will produce fastq files for all Library Aliquots within the Library Pool applied to a given lane.</p>
@@ -2100,6 +2166,7 @@ This document has the following sections:
 <h5><code>library pool alignment status</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>1b163e8d-fb02-4f95-be76-f72f8fae0a04</code></li>
+<li><strong>NHash ID:</strong> <code>PD-QRQRLO49</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Whether the Library Pool is approved for alignment or not</p>
@@ -2110,6 +2177,7 @@ This document has the following sections:
 <h5><code>library pool sequencing instrument</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>26b2d0c6-6e01-4238-8992-e138a8d9970c</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LELEPG50</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Pool Sequencing Instrument</p>
@@ -2120,6 +2188,7 @@ This document has the following sections:
 <h5><code>library pool flowcell type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>4b17b73a-ab3c-46c2-81ff-d32da499bccd</code></li>
+<li><strong>NHash ID:</strong> <code>PD-UXUXCN35</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Pool Flowcell Type</p>
@@ -2130,6 +2199,7 @@ This document has the following sections:
 <h5><code>library pool fastq submission ID</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>a314a71c-d68a-4da0-9829-0d64c5087b89</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GXGXFB34</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>Library Pool FASTQ Submission ID</p>
@@ -2139,6 +2209,7 @@ This document has the following sections:
 <h5><code>library pool projects</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b13d9d14-d825-4b50-b20f-716c88ae03ee</code></li>
+<li><strong>NHash ID:</strong> <code>PD-MOMOLO49</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Pool Projects</p>
@@ -2149,6 +2220,7 @@ This document has the following sections:
 <h5><code>library pool labs</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>24b59a2a-d841-48b3-b251-4e6210417c4a</code></li>
+<li><strong>NHash ID:</strong> <code>PD-XOXOLO49</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 </ul>
 <p>Library Pool Labs</p>
@@ -2159,6 +2231,7 @@ This document has the following sections:
 <h5><code>NeMO pool bucket</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>eb042898-2e7a-49d8-8378-6fe87aceb80c</code></li>
+<li><strong>NHash ID:</strong> <code>PD-EYEYPI37</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 </ul>
 <p>Nemo Pool Bucket</p>
@@ -2170,6 +2243,7 @@ This document has the following sections:
 <h5><code>Name of metadata field</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>UUID of field in BICAN Ecosystem</code></li>
+<li><strong>NHash ID:</strong> <code>NHash ID for this field</code></li>
 <li><strong>Data Type:</strong> <code>Type of values in this field (integer; float; text; date)</code></li>
 <li><strong>Aliases:</strong> Aliases for this metadata element in other schemas/resources</li>
 <li><strong>Subsets:</strong> Data use subset for this field</li>

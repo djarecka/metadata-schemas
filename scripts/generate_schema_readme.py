@@ -29,6 +29,12 @@ The CSVs in this repo do not share one column vocabulary. There are three:
    "LinkML Slot Name", plus NIMP-only identifier columns.
    (Donor_Metadata.csv, Library_Minimal_Metadata.csv, Library_QC_Metadata.csv)
 
+4. BICAN schema template (docs/templates/): "Record Type", "BICAN Field Name",
+   "Description", "Required" (not "Nullable"), "Recommended", "Multivalued",
+   "Annotation: <name>" columns, and the LinkML Fields tab's columns joined on
+   (see scripts/fetch_schema_table.py). Rows are grouped by Record Type, in
+   the order of the table.
+
 3. schemasheets LinkML model sheet: "LinkML Class Name", "LinkML Slot",
    "Attribute Name", "Definition", "Nullable", "Alias" (singular), plus
    project-specific columns such as "AIT Location" and "Source".
@@ -112,7 +118,22 @@ def _field_name(row: dict) -> str:
 
 
 def _linkml_class(row: dict) -> str:
-    return _get(row, "LinkML Class", "LinkML Class Name")
+    # The template's Record Type comes first: its LinkML Class is empty for
+    # fields that are not in the model yet.
+    return _get(row, "Record Type", "LinkML Class", "LinkML Class Name")
+
+
+def _required(row: dict) -> bool:
+    """The template has Required; the older tables have Nullable (inverted)."""
+    if any(k.lower() == "required" for k in row):
+        return _get(row, "Required").upper() == "TRUE"
+    return _get(row, "Nullable", "nullable").upper() == "FALSE"
+
+
+def _permissible_values(text: str) -> list[str]:
+    """The template separates values with '|'; the older tables with ','."""
+    sep = "|" if "|" in text else ","
+    return [v.strip() for v in text.split(sep) if v.strip()]
 
 
 # ---------------------------------------------------------------------------
@@ -128,7 +149,10 @@ def group_rows(rows: list[dict]) -> tuple[list[str], dict[str, list[dict]]]:
             continue
         cls = _linkml_class(row)
         groups.setdefault(cls, []).append(row)
-    ordered_keys = sorted(groups.keys(), key=lambda k: ("" if k == "" else "~" + k))
+    if any("Record Type" in row for row in rows):
+        ordered_keys = list(groups)            # template: keep the table's order
+    else:
+        ordered_keys = sorted(groups.keys(), key=lambda k: ("" if k == "" else "~" + k))
     return ordered_keys, groups
 
 
@@ -177,6 +201,15 @@ def build_readme_section(
         lines.append(s)
 
     ordered_keys, groups = group_rows(rows)
+    # A field name used by several classes (e.g. content_url) gets the class in its
+    # anchor, so each detail block can be linked to; other anchors are unchanged.
+    seen: dict[str, int] = {}
+    for cls in ordered_keys:
+        for name in {_field_name(r) for r in groups[cls]}:
+            seen[name] = seen.get(name, 0) + 1
+
+    def aid_for(cls: str, name: str) -> str:
+        return anchor_id(f"{cls}-{name}" if seen.get(name, 0) > 1 and cls else name)
 
     w(readme_start + "\n")
     w(f"## {section_title}\n")
@@ -205,12 +238,11 @@ def build_readme_section(
         for row in groups[cls]:
             name = _field_name(row)
             dtype = _get(row, "Data Type") or "—"
-            nullable = _get(row, "Nullable", "nullable")
-            required = "yes" if nullable.upper() == "FALSE" else "no"
+            required = "yes" if _required(row) else "no"
             aliases = _get(row, "Aliases", "Alias") or "—"
             definition = _get(row, "Definition", "definition", "Description")
             short_def = definition[:120] + "…" if len(definition) > 120 else definition
-            aid = anchor_id(name)
+            aid = aid_for(cls, name)
             w(f"| [`{cell(name)}`](#{aid}) | {cell(dtype)} | {required} | {cell(aliases)} | {cell(short_def)} |\n")
 
     w("\n### Property Details\n")
@@ -222,8 +254,7 @@ def build_readme_section(
         for row in groups[cls]:
             name = _field_name(row)
             dtype = _get(row, "Data Type")
-            nullable = _get(row, "Nullable", "nullable")
-            required = nullable.upper() == "FALSE"
+            required = _required(row)
             aliases = _get(row, "Aliases", "Alias")
             definition = _get(row, "Definition", "definition", "Description")
             uuid = _get(row, "BICAN UUID")
@@ -233,16 +264,24 @@ def build_readme_section(
             max_val = _get(row, "Max Value", "max value")
             unit = _get(row, "Unit")
             subsets = _get(row, "Subsets")
-            aid = anchor_id(name)
-            req_label = "required" if required else "optional"
+            nhash = _get(row, "NHash ID")
+            multivalued = _get(row, "Multivalued").upper() == "TRUE"
+            recommended = _get(row, "Recommended").upper() == "TRUE"
+            annotations = [(k[len("Annotation:"):].strip(), v) for k, v in row.items()
+                           if k.startswith("Annotation:") and v]
+            aid = aid_for(cls, name)
+            req_label = "required" if required else ("recommended" if recommended else "optional")
 
             w(f'\n<div id="{e(aid)}" class="field-detail">\n')
             w(f"<h5><code>{e(name)}</code> <em>({req_label})</em></h5>\n")
             w("<ul>\n")
             if uuid:
                 w(f"<li><strong>BICAN UUID:</strong> <code>{e(uuid)}</code></li>\n")
+            if nhash:
+                w(f"<li><strong>NHash ID:</strong> <code>{e(nhash)}</code></li>\n")
             if dtype:
-                w(f"<li><strong>Data Type:</strong> <code>{e(dtype)}</code></li>\n")
+                w(f"<li><strong>Data Type:</strong> <code>{e(dtype)}</code>"
+                  f"{' (multivalued)' if multivalued else ''}</li>\n")
             if aliases:
                 w(f"<li><strong>Aliases:</strong> {e(aliases)}</li>\n")
             if subsets:
@@ -254,11 +293,15 @@ def build_readme_section(
                 if unit:
                     rng += f" {unit}"
                 w(f"<li><strong>Range:</strong> {e(rng)}</li>\n")
+            elif unit:
+                w(f"<li><strong>Unit:</strong> {e(unit)}</li>\n")
+            for key, value in annotations:
+                w(f"<li><strong>{e(key)}:</strong> {e(value)}</li>\n")
             w("</ul>\n")
             w(f"<p>{e(definition)}</p>\n")
 
             if permissible:
-                values = [v.strip() for v in permissible.split(",") if v.strip()]
+                values = _permissible_values(permissible)
                 if values:
                     joined = ", ".join(f"<code>{e(v)}</code>" for v in values)
                     w(f"<p><strong>Permissible values:</strong> {joined}</p>\n")

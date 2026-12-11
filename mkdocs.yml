@@ -43,3 +43,5 @@ nav:
       - Institutional Certification: schemas/Institutional-Certification/README.md
       - HMBA Macaque Donor and Tissue Metadata: schemas/Macaque-Metadata/README.md
       - Cell Taxonomy (LinkML slots): schemas/Cell-Taxonomy/README.md
+      - Patch-seq (draft): schemas/Patch-seq/README.md
+  - Schema template (draft): templates/README.md

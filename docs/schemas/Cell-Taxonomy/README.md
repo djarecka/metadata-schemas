@@ -17,7 +17,7 @@
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this abbreviation entry. |
+| [`id`](#abbreviation-id) | string | yes | — | Unique identifier for this abbreviation entry. |
 | [`term`](#term) | string | yes | — | An abbreviation term as it appears in a cell type or cell set name. |
 | [`meaning`](#meaning) | string | yes | — | The decoded meaning of the abbreviation term. |
 | [`entity_type`](#entity_type) | AbbreviationEntityType | yes | — | The entity type which the abbreviation term denotes. |
@@ -26,7 +26,7 @@
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for each individual cell. |
+| [`id`](#cell-id) | string | yes | — | Unique identifier for each individual cell. |
 | [`cluster_id`](#cluster_id) | string | yes | — | Human-readable cluster label for the cluster assigned to this cell at a given annotation level. |
 | [`load_id`](#load_id) | string | no | — | Identifier for the sequencing library from which molecular measurements were derived. |
 | [`assay`](#assay) | string | no | — | Human-readable sequencing modality (e.g. 10x 3&#x27; v3). |
@@ -41,33 +41,33 @@
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this annotation level. |
-| [`name`](#name) | string | yes | — | Name of this annotation level used as column header in obs (e.g. Class, Subclass). |
-| [`order`](#order) | integer | no | — | Integer rank of this annotation level in the hierarchy; lower values are broader types. |
+| [`id`](#celltypeset-id) | string | yes | — | Unique identifier for this annotation level. |
+| [`name`](#celltypeset-name) | string | yes | — | Name of this annotation level used as column header in obs (e.g. Class, Subclass). |
+| [`order`](#celltypeset-order) | integer | no | — | Integer rank of this annotation level in the hierarchy; lower values are broader types. |
 | [`cell_type_set_type`](#cell_type_set_type) | CellTypeSetType | yes | — | A tag denoting whether this grouping represents a taxonomic level or neighborhood. |
-| [`has_abbreviation`](#has_abbreviation) | Abbreviation | no | — | One of potentially many abbreviations that are part of the cell type set name. |
+| [`has_abbreviation`](#celltypeset-has_abbreviation) | Abbreviation | no | — | One of potentially many abbreviations that are part of the cell type set name. |
 
 #### CellTypeTaxon
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this cell type taxon. |
-| [`name`](#name) | string | yes | — | Human-readable label for this cell type taxon at the given annotation level (e.g. Glutamatergic). |
-| [`accession_id`](#accession_id) | string | yes | — | Stable cross-version identifier for this cell type taxon (e.g. CS20230722_CLAS_11). |
-| [`order`](#order) | integer | no | — | The priority or display order of this taxon among all taxons in the taxonomy. |
+| [`id`](#celltypetaxon-id) | string | yes | — | Unique identifier for this cell type taxon. |
+| [`name`](#celltypetaxon-name) | string | yes | — | Human-readable label for this cell type taxon at the given annotation level (e.g. Glutamatergic). |
+| [`accession_id`](#celltypetaxon-accession_id) | string | yes | — | Stable cross-version identifier for this cell type taxon (e.g. CS20230722_CLAS_11). |
+| [`order`](#celltypetaxon-order) | integer | no | — | The priority or display order of this taxon among all taxons in the taxonomy. |
 | [`cell_type_ontology_term`](#cell_type_ontology_term) | string | no | cell_type_ontology_term_id | CL ontology term for this cell type; use CL:0000003 for native cell if unknown. |
 | [`number_of_cells`](#number_of_cells) | integer | yes | — | The aggregated number of cells that defines this cell type taxon. |
-| [`has_abbreviation`](#has_abbreviation) | Abbreviation | no | — | One of potentially many abbreviations that are part of the cell type taxon name. |
+| [`has_abbreviation`](#celltypetaxon-has_abbreviation) | Abbreviation | no | — | One of potentially many abbreviations that are part of the cell type taxon name. |
 
 #### CellTypeTaxonomy
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this taxonomy. |
+| [`id`](#celltypetaxonomy-id) | string | yes | — | Unique identifier for this taxonomy. |
 | [`title`](#title) | string | yes | name | Description differentiating this taxonomy from others in the same collection; should be unique within a collection. |
-| [`accession_id`](#accession_id) | string | yes | — | Provider-assigned accession identifier for this taxonomy (e.g. CCN20230722). |
+| [`accession_id`](#celltypetaxonomy-accession_id) | string | yes | — | Provider-assigned accession identifier for this taxonomy (e.g. CCN20230722). |
 | [`schema_version`](#schema_version) | string | yes | — | Version of the AIT schema used to produce this file (e.g. 1.0.0). |
-| [`content_url`](#content_url) | uri | no | dataset_purl | Permanent URL to molecular data if the expression matrix is not embedded in the file. |
+| [`content_url`](#celltypetaxonomy-content_url) | uri | no | dataset_purl | Permanent URL to molecular data if the expression matrix is not embedded in the file. |
 | [`batch_condition`](#batch_condition) | string | no | — | Cell metadata key(s) in obs that define batches for normalization or integration. |
 | [`dendrogram`](#dendrogram) | string | no | — | JSON-formatted hierarchical clustering dendrogram encoding the taxonomy hierarchy. |
 | [`hierarchy`](#hierarchy) | string | yes | — | Ordered mapping of annotation level names to integer ranks; lower rank means broader type. |
@@ -85,37 +85,37 @@
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this cluster. |
-| [`name`](#name) | string | yes | — | Human-readable label for this cluster; corresponds to cluster_id values in obs. |
+| [`id`](#cluster-id) | string | yes | — | Unique identifier for this cluster. |
+| [`name`](#cluster-name) | string | yes | — | Human-readable label for this cluster; corresponds to cluster_id values in obs. |
 | [`number_of_observations`](#number_of_observations) | integer | yes | — | Number of cells assigned to this cluster. |
 
 #### ClusterSet
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this cluster set. |
-| [`name`](#name) | string | no | — | Human-readable name for this cluster set (e.g. the name of the clustering run). |
+| [`id`](#clusterset-id) | string | yes | — | Unique identifier for this cluster set. |
+| [`name`](#clusterset-name) | string | no | — | Human-readable name for this cluster set (e.g. the name of the clustering run). |
 
 #### ColorPalette
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this color palette. |
-| [`name`](#name) | string | no | — | Name of the color palette. |
+| [`id`](#colorpalette-id) | string | yes | — | Unique identifier for this color palette. |
+| [`name`](#colorpalette-name) | string | no | — | Name of the color palette. |
 | [`description`](#description) | string | no | — | Description of the color palette. |
 
 #### DisplayColor
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this display color entry. |
+| [`id`](#displaycolor-id) | string | yes | — | Unique identifier for this display color entry. |
 | [`color_hex_triplet`](#color_hex_triplet) | string | yes | — | A hex string representing the display color for an associated entity. |
 
 #### Embedding
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this embedding. |
+| [`id`](#embedding-id) | string | yes | — | Unique identifier for this embedding. |
 | [`embedding_key`](#embedding_key) | string | yes | — | Key used to store the embedding in obsm; must be prefixed with X_ (e.g. X_umap, X_pca). |
 | [`embedding_matrix`](#embedding_matrix) | float | yes | — | N-dimensional matrix of shape n_cells × n_dims representing the low-dimensional projection. |
 
@@ -123,9 +123,9 @@
 
 | Property | Type | Required | Aliases | Description |
 |----------|------|----------|---------|-------------|
-| [`id`](#id) | string | yes | — | Unique identifier for this expression matrix. |
+| [`id`](#expressionmatrix-id) | string | yes | — | Unique identifier for this expression matrix. |
 | [`matrix_type`](#matrix_type) | ExpressionMatrixType | yes | — | Whether this matrix contains normalized expression values or raw counts. |
-| [`content_url`](#content_url) | uri | no | dataset_purl | URL to the matrix file if the matrix is not embedded directly in the h5ad file. |
+| [`content_url`](#expressionmatrix-content_url) | uri | no | dataset_purl | URL to the matrix file if the matrix is not embedded directly in the h5ad file. |
 
 ### Property Details
 
@@ -149,7 +149,7 @@
 
 #### Abbreviation
 
-<div id="id" class="field-detail">
+<div id="abbreviation-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -188,7 +188,7 @@
 
 #### Cell
 
-<div id="id" class="field-detail">
+<div id="cell-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -281,7 +281,7 @@
 
 #### CellTypeSet
 
-<div id="id" class="field-detail">
+<div id="celltypeset-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -290,7 +290,7 @@
 <p>Unique identifier for this annotation level.</p>
 </div>
 
-<div id="name" class="field-detail">
+<div id="celltypeset-name" class="field-detail">
 <h5><code>name</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -299,7 +299,7 @@
 <p>Name of this annotation level used as column header in obs (e.g. Class, Subclass).</p>
 </div>
 
-<div id="order" class="field-detail">
+<div id="celltypeset-order" class="field-detail">
 <h5><code>order</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>integer</code></li>
@@ -318,7 +318,7 @@
 <p><strong>Permissible values:</strong> <code>taxonomic_level</code>, <code>neighborhood</code></p>
 </div>
 
-<div id="has_abbreviation" class="field-detail">
+<div id="celltypeset-has_abbreviation" class="field-detail">
 <h5><code>has_abbreviation</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>Abbreviation</code></li>
@@ -329,7 +329,7 @@
 
 #### CellTypeTaxon
 
-<div id="id" class="field-detail">
+<div id="celltypetaxon-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -337,7 +337,7 @@
 <p>Unique identifier for this cell type taxon.</p>
 </div>
 
-<div id="name" class="field-detail">
+<div id="celltypetaxon-name" class="field-detail">
 <h5><code>name</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -346,7 +346,7 @@
 <p>Human-readable label for this cell type taxon at the given annotation level (e.g. Glutamatergic).</p>
 </div>
 
-<div id="accession_id" class="field-detail">
+<div id="celltypetaxon-accession_id" class="field-detail">
 <h5><code>accession_id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -355,7 +355,7 @@
 <p>Stable cross-version identifier for this cell type taxon (e.g. CS20230722_CLAS_11).</p>
 </div>
 
-<div id="order" class="field-detail">
+<div id="celltypetaxon-order" class="field-detail">
 <h5><code>order</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>integer</code></li>
@@ -383,7 +383,7 @@
 <p>The aggregated number of cells that defines this cell type taxon.</p>
 </div>
 
-<div id="has_abbreviation" class="field-detail">
+<div id="celltypetaxon-has_abbreviation" class="field-detail">
 <h5><code>has_abbreviation</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>Abbreviation</code></li>
@@ -394,7 +394,7 @@
 
 #### CellTypeTaxonomy
 
-<div id="id" class="field-detail">
+<div id="celltypetaxonomy-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -412,7 +412,7 @@
 <p>Description differentiating this taxonomy from others in the same collection; should be unique within a collection.</p>
 </div>
 
-<div id="accession_id" class="field-detail">
+<div id="celltypetaxonomy-accession_id" class="field-detail">
 <h5><code>accession_id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -429,7 +429,7 @@
 <p>Version of the AIT schema used to produce this file (e.g. 1.0.0).</p>
 </div>
 
-<div id="content_url" class="field-detail">
+<div id="celltypetaxonomy-content_url" class="field-detail">
 <h5><code>content_url</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>uri</code></li>
@@ -550,7 +550,7 @@
 
 #### Cluster
 
-<div id="id" class="field-detail">
+<div id="cluster-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -559,7 +559,7 @@
 <p>Unique identifier for this cluster.</p>
 </div>
 
-<div id="name" class="field-detail">
+<div id="cluster-name" class="field-detail">
 <h5><code>name</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -579,7 +579,7 @@
 
 #### ClusterSet
 
-<div id="id" class="field-detail">
+<div id="clusterset-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -588,7 +588,7 @@
 <p>Unique identifier for this cluster set.</p>
 </div>
 
-<div id="name" class="field-detail">
+<div id="clusterset-name" class="field-detail">
 <h5><code>name</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -599,7 +599,7 @@
 
 #### ColorPalette
 
-<div id="id" class="field-detail">
+<div id="colorpalette-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -608,7 +608,7 @@
 <p>Unique identifier for this color palette.</p>
 </div>
 
-<div id="name" class="field-detail">
+<div id="colorpalette-name" class="field-detail">
 <h5><code>name</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -628,7 +628,7 @@
 
 #### DisplayColor
 
-<div id="id" class="field-detail">
+<div id="displaycolor-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -648,7 +648,7 @@
 
 #### Embedding
 
-<div id="id" class="field-detail">
+<div id="embedding-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -676,7 +676,7 @@
 
 #### ExpressionMatrix
 
-<div id="id" class="field-detail">
+<div id="expressionmatrix-id" class="field-detail">
 <h5><code>id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>string</code></li>
@@ -694,7 +694,7 @@
 <p><strong>Permissible values:</strong> <code>normalized</code>, <code>raw_count</code></p>
 </div>
 
-<div id="content_url" class="field-detail">
+<div id="expressionmatrix-content_url" class="field-detail">
 <h5><code>content_url</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>Data Type:</strong> <code>uri</code></li>

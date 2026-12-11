@@ -101,6 +101,19 @@ python3 "$SCRIPT" \
 # (Proposed BICAN Field Name, BICAN UUID, LinkML Class, Definition, ...), so it
 # could be wired in without new mapping work. Not done yet.
 
+# Patch-seq is in the BICAN schema template (docs/templates/): fetched by
+# fetch_schema_tables.yaml with its Fields and LinkML Fields tabs joined into
+# Patch-seq.csv (config/schemas/Patch-seq.yaml).
+# Skipped until the first fetch has brought the table in.
+if [ -f "docs/schemas/Patch-seq/Patch-seq.csv" ]; then
+  python3 "$SCRIPT" \
+    "docs/schemas/Patch-seq/Patch-seq.csv" \
+    --status "Draft for review" \
+    --version "0.1" \
+    --date "2026-12-02" \
+    --readme "docs/schemas/Patch-seq/README.md"
+fi
+
 python3 "$(dirname "$SCRIPT")/sync_index_intro.py" README.md docs/index.md
 
 echo "Done."

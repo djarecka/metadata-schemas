@@ -3305,6 +3305,7 @@ This document has the following sections:
 <h5><code>donor_nhash_id</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>98b28574-f97f-4436-b723-10a6508431b5</code></li>
+<li><strong>NHash ID:</strong> <code>PD-DEXRDO36</code></li>
 <li><strong>Data Type:</strong> <code>text</code></li>
 <li><strong>Aliases:</strong> NHash Donor ID</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3316,6 +3317,7 @@ This document has the following sections:
 <h5><code>repository</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>408682ed-0e27-41e2-b9fa-f05674366d6e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-NYNYAR61</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Repository</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3328,6 +3330,7 @@ This document has the following sections:
 <h5><code>donor_source</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>0d0cf732-0f76-409d-9a73-7a96d829d3d3</code></li>
+<li><strong>NHash ID:</strong> <code>PD-TPTPPS27</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Donor Source</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3340,6 +3343,7 @@ This document has the following sections:
 <h5><code>ethnicity</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>918370df-49f6-4361-9c52-f46b16412980</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JEJECK48</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Ethnicity</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3352,6 +3356,7 @@ This document has the following sections:
 <h5><code>race</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>e515c009-550e-4f9c-b1b6-fc876a6fb2a8</code></li>
+<li><strong>NHash ID:</strong> <code>PD-PRPRRP41</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Race</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3364,6 +3369,7 @@ This document has the following sections:
 <h5><code>secondary_race</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>192fe5b1-c812-4767-86fb-3178f9914705</code></li>
+<li><strong>NHash ID:</strong> <code>PD-SESEQB42</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Second Race</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3376,6 +3382,7 @@ This document has the following sections:
 <h5><code>sex</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>c819b9d5-2fde-40b2-bf0d-e07b56f96ac9</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LXUBTM45</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Sex at Birth</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3388,6 +3395,7 @@ This document has the following sections:
 <h5><code>gender</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>1c71e775-65aa-442b-a392-1cf9a44e326e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-KLKLJH33</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Gender at Time of Death</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3400,6 +3408,7 @@ This document has the following sections:
 <h5><code>sex_orientation</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>e47e8a2f-72fb-4036-b288-f4580dc2aa4e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-HKHGTM45</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Sexual Orientation at Time of Death</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3412,6 +3421,7 @@ This document has the following sections:
 <h5><code>age_of_death</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>14eb923a-161d-45e2-889d-81fea7b632b6</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FTEMQD38</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Aliases:</strong> Age Value (Years)</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3424,6 +3434,7 @@ This document has the following sections:
 <h5><code>birth_country_name</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9c27fd29-b512-492f-a32f-b615c7585ff7</code></li>
+<li><strong>NHash ID:</strong> <code>PD-SQSQDF25</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Birth Country Name</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3436,6 +3447,7 @@ This document has the following sections:
 <h5><code>primary_language</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>abe9edc7-96ca-4c6a-a1ed-c008548cc373</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ATEVEV39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Primary Language Code</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3448,6 +3460,7 @@ This document has the following sections:
 <h5><code>secondary_language</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>37b7495f-b010-4d1c-ae32-9cb19c680950</code></li>
+<li><strong>NHash ID:</strong> <code>PD-OBIUQB42</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Secondary Language Code</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3460,6 +3473,7 @@ This document has the following sections:
 <h5><code>marital_status</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>4f0e41c9-dd15-4a37-ae6b-11b7131d7cba</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JCYJCN35</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Marital or Partner Status ATOD</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3472,6 +3486,7 @@ This document has the following sections:
 <h5><code>education_years_number</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>add3f7fe-ae60-4cc1-bb2e-72bbbe9a1a7d</code></li>
+<li><strong>NHash ID:</strong> <code>PD-SJSJRC41</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Aliases:</strong> Education Years Number</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3484,6 +3499,7 @@ This document has the following sections:
 <h5><code>handedness</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>82a4087c-d0e3-48ca-8bea-a81eefc683a0</code></li>
+<li><strong>NHash ID:</strong> <code>PD-WGWGTM45</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Handedness</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3496,6 +3512,7 @@ This document has the following sections:
 <h5><code>confirmed_hbcac</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b6cdddf7-6f0b-4855-a0fa-16c2ab29f219</code></li>
+<li><strong>NHash ID:</strong> <code>PD-YBLATM45</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> HBCAC Confirmation Status</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3508,6 +3525,7 @@ This document has the following sections:
 <h5><code>age_at_death_value</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>57e24d3c-c9c7-4ef3-9809-a35802d563ec</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FTFTCP24</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> Age at Death Value</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3519,6 +3537,7 @@ This document has the following sections:
 <h5><code>age_at_death_unit</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b5436e99-f0a7-4c30-825d-56b88ee2ac1d</code></li>
+<li><strong>NHash ID:</strong> <code>PD-AVAVEV39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Age at Death Unit</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3531,6 +3550,7 @@ This document has the following sections:
 <h5><code>age_at_death_reference_point</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3bed1f94-9d82-4ed7-afdf-79d896b24dbb</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RARAGG39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Age at Death Reference Point</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3543,6 +3563,7 @@ This document has the following sections:
 <h5><code>donor_species</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>6837cb02-6bd7-4fb8-838c-9062ead96ba4</code></li>
+<li><strong>NHash ID:</strong> <code>PD-HEHERP41</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Donor Species</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3555,6 +3576,7 @@ This document has the following sections:
 <h5><code>consent_status</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>1a53e733-276f-421a-850d-eb46e50db972</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CBCBWQ40</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Consent Status</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3567,6 +3589,7 @@ This document has the following sections:
 <h5><code>positive_test_result</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>0ef73629-5172-4517-a1f8-295be1603b80</code></li>
+<li><strong>NHash ID:</strong> <code>PD-PDZDNL63</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> The Indicator of Serology Test Positivity</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3579,6 +3602,7 @@ This document has the following sections:
 <h5><code>access_level</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>60794406-316a-419b-98a7-5ea49f55392e</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JQJQFQ31</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Access Level</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3591,6 +3615,7 @@ This document has the following sections:
 <h5><code>data_use_limitation</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>aea2f9a4-ebc7-4dc6-97d3-cb517774966d</code></li>
+<li><strong>NHash ID:</strong> <code>PD-DKDKOQ36</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Data Use Limitation</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3603,6 +3628,7 @@ This document has the following sections:
 <h5><code>disease_specification</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>47003dfa-c6a0-4302-998b-0be0fb64261f</code></li>
+<li><strong>NHash ID:</strong> <code>PD-DSDSOQ36</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Disease Specification</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3615,6 +3641,7 @@ This document has the following sections:
 <h5><code>irb_approval_required</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>71ccc15c-0983-420b-9301-ad79d8372ff1</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JVJVFQ31</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> IRB Approval Required</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3627,6 +3654,7 @@ This document has the following sections:
 <h5><code>publication_required</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>7eb1e5a1-a2f5-4ec7-aef3-e2d56ed56a6f</code></li>
+<li><strong>NHash ID:</strong> <code>PD-BGBGAD38</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Publication Required</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3639,6 +3667,7 @@ This document has the following sections:
 <h5><code>collaboration_required</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>95f7b929-6a9f-496d-9512-693397f48dad</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ZAZADF25</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Collaboration Required</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3651,6 +3680,7 @@ This document has the following sections:
 <h5><code>not_for_profit</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>0dc07cdf-93a7-445b-9555-17d0249fe349</code></li>
+<li><strong>NHash ID:</strong> <code>PD-KNSTYJ57</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Not-for-profit Use Only</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3663,6 +3693,7 @@ This document has the following sections:
 <h5><code>methods</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>97ade474-302f-4f56-bad9-603c28a2a721</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CRCRPG50</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Methods</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3675,6 +3706,7 @@ This document has the following sections:
 <h5><code>genetic_study_only</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>f7935a44-f816-4a61-ab57-96439447c63a</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LCLCPG50</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Genetic Study Only</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3687,6 +3719,7 @@ This document has the following sections:
 <h5><code>gsr_controlled_access</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3bb3bf75-ec1d-4ab7-a6a4-28d9da85f948</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LJEAUS44</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Genomic Summary Results (GSR) Controlled Access</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3699,6 +3732,7 @@ This document has the following sections:
 <h5><code>donor_project</code> <em>(required)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>cd772fb0-a2fe-4df3-b2dd-b62370be37fc</code></li>
+<li><strong>NHash ID:</strong> <code>PD-HEHEQB42</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Donor Project</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3711,6 +3745,7 @@ This document has the following sections:
 <h5><code>donor_labs</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b97c384f-a556-42a2-a3c2-c31e5771f481</code></li>
+<li><strong>NHash ID:</strong> <code>PD-APAPRP41</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Donor Labs</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3723,6 +3758,7 @@ This document has the following sections:
 <h5><code>death_causes_data_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>e46e9d58-d982-4800-b7de-67f608951211</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FYUCNY46</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Cause Of Death Data Availability</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3735,6 +3771,7 @@ This document has the following sections:
 <h5><code>rins_data_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>d05825e6-b785-42a3-9bdf-c34b30e698b8</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JRJCAR61</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Rin Data Availability</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3747,6 +3784,7 @@ This document has the following sections:
 <h5><code>rines_data_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>28a5e912-570b-4a7f-87f2-36bd5db92090</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CJRWAR61</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Rine Data Availability</li>
 <li><strong>Subsets:</strong> General Subject Fields</li>
@@ -3759,6 +3797,7 @@ This document has the following sections:
 <h5><code>hemisphere</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>68b7a28b-d695-4ec9-800b-6a27ca206081</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JRJRFQ31</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Hemisphere</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3771,6 +3810,7 @@ This document has the following sections:
 <h5><code>post_mortem_interval</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>6fd5c5ac-b128-4a4a-ae98-09eaeba22f92</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CHCHLC46</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> Post Mortem Interval</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3783,6 +3823,7 @@ This document has the following sections:
 <h5><code>left_hemisphere_preparation</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>57d5378f-a451-4bf5-a472-cc88d0d29586</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JSJSUS44</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Left Hemisphere Preparation</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3795,6 +3836,7 @@ This document has the following sections:
 <h5><code>left_hemisphere_prep_2</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>d76753fb-b30b-419b-b853-d341510d8034</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ZMPWIB34</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Left Hemisphere Preparation (Second Method)</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3807,6 +3849,7 @@ This document has the following sections:
 <h5><code>right_hemisphere_preparation</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>477c2600-f979-43c5-9c61-ab61fd771584</code></li>
+<li><strong>NHash ID:</strong> <code>PD-MLMLPG50</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Right Hemisphere Preparation</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3819,6 +3862,7 @@ This document has the following sections:
 <h5><code>right_hemisphere_prep_2</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b0a52336-fe31-4ac4-8914-b0bb76a8ef5a</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FWUVWQ40</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Right Hemisphere Preparation (Second Method)</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3831,6 +3875,7 @@ This document has the following sections:
 <h5><code>rin</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>cd472c0d-0b64-45c9-a38e-e54d15cea953</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LPLPSK50</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> RIN</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3843,6 +3888,7 @@ This document has the following sections:
 <h5><code>rine</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>1210148d-d8fb-45aa-b51a-4b19b6d09bec</code></li>
+<li><strong>NHash ID:</strong> <code>PD-XCXCRC41</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> RINe</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3855,6 +3901,7 @@ This document has the following sections:
 <h5><code>ph</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>9e67af02-c081-43e1-a42c-bf9603cae616</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FXFXDK42</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> pH</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3867,6 +3914,7 @@ This document has the following sections:
 <h5><code>brain_weight</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>546fc32d-f8a2-4c00-924a-8c4730f11f51</code></li>
+<li><strong>NHash ID:</strong> <code>PD-WUASWQ40</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Aliases:</strong> Brain Weight Measurement</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3879,6 +3927,7 @@ This document has the following sections:
 <h5><code>weighed_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>a7463e3f-0c61-4718-a7d0-60fd2116908a</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FGHMDF25</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Brain Tissue Weighed Type</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3891,6 +3940,7 @@ This document has the following sections:
 <h5><code>photo_2d_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>611beda8-1ac6-4183-a284-04a30bb474f3</code></li>
+<li><strong>NHash ID:</strong> <code>PD-NINIEV39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Photo 2d Available</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3903,6 +3953,7 @@ This document has the following sections:
 <h5><code>scan_3d_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>658e8a80-e232-438f-8c1e-d5f38724dc55</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RBRBQB42</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Scan 3d Available</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3915,6 +3966,7 @@ This document has the following sections:
 <h5><code>antemortem_mri_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>43a04caa-4f28-47ac-8a9d-74c40f10776f</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RCRCRC24</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Antemortem MRI Available</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3927,6 +3979,7 @@ This document has the following sections:
 <h5><code>postmortem_mri_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>0badd072-0c25-48c6-9357-44d5b5bc0818</code></li>
+<li><strong>NHash ID:</strong> <code>PD-YNYNEV39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Postmortem MRI Available</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3939,6 +3992,7 @@ This document has the following sections:
 <h5><code>postmortem_mri_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>64a607a9-21e6-4c73-8f2e-2d67b0dc51c8</code></li>
+<li><strong>NHash ID:</strong> <code>PD-BEBEEV39</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Postmortem MRI Type</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3951,6 +4005,7 @@ This document has the following sections:
 <h5><code>non_brain_specimen_data_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>e537aacd-040a-423b-9920-9ce5adecf111</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JSFGYJ57</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Non-Brain Specimen Data Availability</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3963,6 +4018,7 @@ This document has the following sections:
 <h5><code>neurologic_events_data_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>27a7df05-5aec-4060-85b9-2b4658ecd1e8</code></li>
+<li><strong>NHash ID:</strong> <code>PD-SLCHJH85</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Neurologic Events Data Availability</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3975,6 +4031,7 @@ This document has the following sections:
 <h5><code>infectious_testings_data_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>af034af4-9a8d-49ed-a100-1e87ebe962f5</code></li>
+<li><strong>NHash ID:</strong> <code>PD-AATACA52</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Infectious Testing Data Availability</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3987,6 +4044,7 @@ This document has the following sections:
 <h5><code>tox_screening_data_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3730c096-5524-43f4-a3c0-010ccdf80ae1</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LELMNL63</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Toxicology Screening Data Availability</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -3999,6 +4057,7 @@ This document has the following sections:
 <h5><code>nn_diagnoses_data_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>87a4e421-4586-4938-91cc-6ae4e6e95dde</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JXZWYJ57</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Neurologic And/Or Neuropathologic Diagnoses Data Availability</li>
 <li><strong>Subsets:</strong> General Specimen Data</li>
@@ -4011,6 +4070,7 @@ This document has the following sections:
 <h5><code>non_brain_tissue_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3a064c96-a956-4cf3-8b77-056b8e392f99</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LGLGRZ37</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Non-Brain Tissue Available</li>
 <li><strong>Subsets:</strong> Non-Brain Specimen Collected</li>
@@ -4023,6 +4083,7 @@ This document has the following sections:
 <h5><code>tissue_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>33ccbc85-ae35-44d6-8bc6-c2fb91116cf7</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JLJLCT43</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Tissue Type</li>
 <li><strong>Subsets:</strong> Non-Brain Specimen Collected</li>
@@ -4035,6 +4096,7 @@ This document has the following sections:
 <h5><code>clinical_brain_diagnosis</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b49f026b-4f6c-48c8-b170-bf6d24c672ef</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ICLAGO26</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Clinical Brain Diagnosis Available</li>
 <li><strong>Subsets:</strong> Diagnoses</li>
@@ -4047,6 +4109,7 @@ This document has the following sections:
 <h5><code>clinical_brain_diagnosis_confidence_level</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>2e72b4b9-d5fb-4f0d-897c-1f977ed4fabd</code></li>
+<li><strong>NHash ID:</strong> <code>PD-LCLCJH33</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Clinical Brain Diagnosis Confidence Level</li>
 <li><strong>Subsets:</strong> Diagnoses</li>
@@ -4059,6 +4122,7 @@ This document has the following sections:
 <h5><code>genetic_diagnosis</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>f67d3837-159d-4868-9749-aa6c83ded7eb</code></li>
+<li><strong>NHash ID:</strong> <code>PD-MWMGGE30</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Genetic Diagnosis Available</li>
 <li><strong>Subsets:</strong> Diagnoses</li>
@@ -4071,6 +4135,7 @@ This document has the following sections:
 <h5><code>genetic_diagnosis_confidence_level</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>cb2b0108-8c07-40e8-92a3-b693b6dc64b4</code></li>
+<li><strong>NHash ID:</strong> <code>PD-NONORZ37</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Genetic Diagnosis Confidence Level</li>
 <li><strong>Subsets:</strong> Diagnoses</li>
@@ -4083,6 +4148,7 @@ This document has the following sections:
 <h5><code>non_brain_diagnosis</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>009ec58e-32e4-4712-930c-056e72c8d8fa</code></li>
+<li><strong>NHash ID:</strong> <code>PD-MCRYRZ37</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Non-Brain Diagnosis Available</li>
 <li><strong>Subsets:</strong> Diagnoses</li>
@@ -4095,6 +4161,7 @@ This document has the following sections:
 <h5><code>non_brain_diagnosis_confidence_level</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>2a7ff937-287b-40a3-a1f6-ebf598683774</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FGFGUS44</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Non-Brain Diagnosis Confidence Level</li>
 <li><strong>Subsets:</strong> Diagnoses</li>
@@ -4107,6 +4174,7 @@ This document has the following sections:
 <h5><code>birth_weight_lbs</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>69d9a60d-32d5-4c3a-a26a-802d8f030c8d</code></li>
+<li><strong>NHash ID:</strong> <code>PD-YOVEEV39</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> Birth Weight Value (Lbs)</li>
 <li><strong>Subsets:</strong> Infant Medical History</li>
@@ -4119,6 +4187,7 @@ This document has the following sections:
 <h5><code>birth_weight_oz</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b6f30050-f762-4427-8533-31738e737ea2</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CANPLC46</code></li>
 <li><strong>Data Type:</strong> <code>float</code></li>
 <li><strong>Aliases:</strong> Birth Weight Value (Oz)</li>
 <li><strong>Subsets:</strong> Infant Medical History</li>
@@ -4131,6 +4200,7 @@ This document has the following sections:
 <h5><code>apgar_5_minute_score_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>e67d93ac-3753-4835-a250-e2ca207b2675</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JCJYRC24</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Apgar Five Minute Score Available</li>
 <li><strong>Subsets:</strong> Infant Medical History</li>
@@ -4143,6 +4213,7 @@ This document has the following sections:
 <h5><code>apgar_5_minute_score</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3a10dabf-39b0-4eb7-8399-85fd325c5646</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GLPDCP24</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Aliases:</strong> Apgar Five Minute Score</li>
 <li><strong>Subsets:</strong> Infant Medical History</li>
@@ -4155,6 +4226,7 @@ This document has the following sections:
 <h5><code>apgar_10_minute_score_available</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3d085ff9-7034-487d-a2b2-b9ae80d55333</code></li>
+<li><strong>NHash ID:</strong> <code>PD-ZJYZRC24</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Apgar Ten Minute Score Available</li>
 <li><strong>Subsets:</strong> Infant Medical History</li>
@@ -4167,6 +4239,7 @@ This document has the following sections:
 <h5><code>apgar_10_minute_score</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>09d512b6-7c20-4693-8894-77824ad7f04d</code></li>
+<li><strong>NHash ID:</strong> <code>PD-YKRCCP24</code></li>
 <li><strong>Data Type:</strong> <code>integer</code></li>
 <li><strong>Aliases:</strong> Apgar Ten Minute Score</li>
 <li><strong>Subsets:</strong> Infant Medical History</li>
@@ -4179,6 +4252,7 @@ This document has the following sections:
 <h5><code>neuropathology_diagnosis</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>87f6d251-e028-4480-9272-3497655fb9cd</code></li>
+<li><strong>NHash ID:</strong> <code>PD-OTALRZ37</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Neuropathology Diagnosis Available</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4191,6 +4265,7 @@ This document has the following sections:
 <h5><code>artifacts</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b344b605-21dd-4e06-9104-21005179026f</code></li>
+<li><strong>NHash ID:</strong> <code>PD-FUFUAD38</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Artifacts</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4203,6 +4278,7 @@ This document has the following sections:
 <h5><code>artifacts_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>dc217b9b-ed6b-48e2-93b4-4f648dc395f7</code></li>
+<li><strong>NHash ID:</strong> <code>PD-NCNCRC24</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Artifacts Type</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4215,6 +4291,7 @@ This document has the following sections:
 <h5><code>developmental</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>c259cdc2-7c68-48de-ab57-57328f3bddfa</code></li>
+<li><strong>NHash ID:</strong> <code>PD-MVMVIB34</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Developmental</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4227,6 +4304,7 @@ This document has the following sections:
 <h5><code>inflammatory</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>05e83583-078d-4a1e-892d-e6f611e5a0b8</code></li>
+<li><strong>NHash ID:</strong> <code>PD-AMAMCA52</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Inflammatory</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4239,6 +4317,7 @@ This document has the following sections:
 <h5><code>infectious</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>266f5fb8-716b-4472-be30-4a94b62f2245</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CICINY46</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Infectious</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4251,6 +4330,7 @@ This document has the following sections:
 <h5><code>traumatic</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>a00497c0-376f-4b2e-b60e-d6add2af41dc</code></li>
+<li><strong>NHash ID:</strong> <code>PD-PIPIRP41</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Traumatic</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4263,6 +4343,7 @@ This document has the following sections:
 <h5><code>traumatic_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>01d2f488-f30b-40e0-913f-c9adc6b39b97</code></li>
+<li><strong>NHash ID:</strong> <code>PD-DRDRCT43</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Traumatic Type</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4275,6 +4356,7 @@ This document has the following sections:
 <h5><code>vascular</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b02d8386-d059-42a8-94cb-751d56b15b3a</code></li>
+<li><strong>NHash ID:</strong> <code>PD-YIYIKM58</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Vascular</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4287,6 +4369,7 @@ This document has the following sections:
 <h5><code>vascular_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>5beafa90-ffdb-4cce-a78c-a3b3175210b6</code></li>
+<li><strong>NHash ID:</strong> <code>PD-RIRITM45</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Vascular Type</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4299,6 +4382,7 @@ This document has the following sections:
 <h5><code>neoplastic</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>3f52a0e9-6469-46d3-8ed5-3cdb8afdc259</code></li>
+<li><strong>NHash ID:</strong> <code>PD-JBJBCN35</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Neoplastic</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4311,6 +4395,7 @@ This document has the following sections:
 <h5><code>neoplastic_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>a58be8f4-2756-4a66-9d05-1fbf44b4e810</code></li>
+<li><strong>NHash ID:</strong> <code>PD-NENERZ37</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Neoplastic Type</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4323,6 +4408,7 @@ This document has the following sections:
 <h5><code>aging</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>40e3caa7-657b-4137-9879-07e6b29bae14</code></li>
+<li><strong>NHash ID:</strong> <code>PD-GIGIGO26</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Aging</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4335,6 +4421,7 @@ This document has the following sections:
 <h5><code>aging_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>5e31b66f-131e-4d5e-8760-ddd85f5634d5</code></li>
+<li><strong>NHash ID:</strong> <code>PD-WNWNRC24</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Aging Type</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4347,6 +4434,7 @@ This document has the following sections:
 <h5><code>neurodegenerative</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>764d80ce-7a83-4e68-92df-34a416475e1b</code></li>
+<li><strong>NHash ID:</strong> <code>PD-CZCZRZ37</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Neurodegenerative</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4359,6 +4447,7 @@ This document has the following sections:
 <h5><code>neurodegenerative_type</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>b150b62c-a968-4f5d-9aa3-d1ab5207ff83</code></li>
+<li><strong>NHash ID:</strong> <code>PD-PEPERZ37</code></li>
 <li><strong>Data Type:</strong> <code>categorical</code></li>
 <li><strong>Aliases:</strong> Neurodegenerative Type</li>
 <li><strong>Subsets:</strong> Neuropathological Diagnoses</li>
@@ -4373,6 +4462,7 @@ This document has the following sections:
 <h5><code>Name of metadata field</code> <em>(optional)</em></h5>
 <ul>
 <li><strong>BICAN UUID:</strong> <code>UUID of field in BICAN Ecosystem</code></li>
+<li><strong>NHash ID:</strong> <code>NHash ID for this field</code></li>
 <li><strong>Data Type:</strong> <code>Type of values in this field (integer; float; text; date)</code></li>
 <li><strong>Aliases:</strong> Aliases for this metadata element in other schemas/resources</li>
 <li><strong>Subsets:</strong> Data use subset for this field</li>

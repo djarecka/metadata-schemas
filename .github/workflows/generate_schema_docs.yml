@@ -11,7 +11,7 @@ on:
       - 'scripts/generate_all_schema_docs.sh'
       - 'scripts/sync_index_intro.py'
   push:
-    branches: [doc-automation]
+    branches: [doc-automation, template-ga-demo]
     paths:
       - 'docs/schemas/**/*.csv'
       - 'README.md'
