@@ -21,6 +21,7 @@ a tab is the number after `#gid=` in its URL.
 | `join` | In a tab: a second tab (`gid`, optional `name`, optional `key`) with the same fields in the same rows, published as one table with the first. Used for the template's `Fields vX` + `LinkML Fields vX` pair; `key` (default `BICAN Field Name`) must match on every row. |
 | `description_row` | `true` if row 2 of the tabs explains the columns (as in the [BICAN template](../../docs/templates/README.md)); that row is dropped. Can also be set per tab. |
 | `keep_columns` | Columns to publish although they are normally removed (see below). |
+| `linkml` | Optional: build the LinkML model from the sheet and draw the record type diagram (`scripts/build_linkml.py`; see its docstring). Names the published `fields`, `classes` and `relations` tables, the gids of the five LinkML tabs under `tabs`, and the `diagram` file. |
 
 ## What is not published
 

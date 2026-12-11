@@ -22,3 +22,17 @@ tabs:
   - name: 4_Relations
     gid: "577869724"
     output: Patch-seq_Relations.csv
+
+# Build the LinkML model from the sheet (scripts/build_linkml.py) and draw the
+# record type diagram shown in docs/schemas/Patch-seq/README.md.
+linkml:
+  fields: Patch-seq.csv
+  classes: Patch-seq_Classes.csv
+  relations: Patch-seq_Relations.csv
+  tabs:
+    classes: {name: 6_LinkML_Classes, gid: "724399416"}
+    schema: {name: 7_LinkML_Schema, gid: "1869577208"}
+    prefixes: {name: 8_LinkML_Prefixes, gid: "182414035"}
+    subsets: {name: 9_LinkML_Subsets, gid: "1145755740"}
+    enums: {name: 10_LinkML_Enums, gid: "388404988"}
+  diagram: figures/patchseq_classes.png

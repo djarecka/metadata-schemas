@@ -30,7 +30,16 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install pyyaml
+        run: |
+          pip install pyyaml "schemasheets==0.4.0" "linkml==1.12.1"
+          sudo apt-get update -qq && sudo apt-get install -y -qq graphviz
+
+      # The models a schema imports (bican_core, library_generation, ...), needed
+      # to build its LinkML model below.
+      - uses: actions/checkout@v4
+        with:
+          repository: brain-bican/models
+          path: _models
 
       # SCHEMA goes through the environment rather than being interpolated into
       # the script body, so a crafted dispatch input cannot inject shell.
@@ -42,6 +51,19 @@ jobs:
             python3 scripts/fetch_schema_table.py --schema "$SCHEMA"
           else
             python3 scripts/fetch_schema_table.py --all
+          fi
+
+      # For schemas whose config has a `linkml:` section: build the LinkML model
+      # from the sheet (into build/, not published) and redraw the record type
+      # diagram shown in the schema's README.
+      - name: Build LinkML model and diagram
+        env:
+          SCHEMA: ${{ inputs.schema }}
+        run: |
+          if [ -n "$SCHEMA" ]; then
+            python3 scripts/build_linkml.py --schema "$SCHEMA" --imports _models/linkml-schema
+          else
+            python3 scripts/build_linkml.py --all --imports _models/linkml-schema
           fi
 
       # Done here rather than left to generate_schema_docs.yml: a PR opened with
@@ -74,7 +96,9 @@ jobs:
             (schema: `${{ env.LABEL }}`, run from `${{ github.ref_name }}`).
 
             The schema docs (`docs/schemas/*/README.md`) were regenerated from the fetched
-            tables in the same run, so the rendered tables are part of this diff.
+            tables in the same run, so the rendered tables are part of this diff. For
+            schemas with a `linkml:` config, the LinkML model was built from the sheet and
+            the record type diagram redrawn (`docs/schemas/<schema>/figures/`).
 
             Review columns (`Review: ...`), Notes, Definition Source, Data Source and Source,
             and the row explaining the columns, are not published; they stay in the sheet.
