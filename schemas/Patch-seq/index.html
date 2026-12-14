@@ -1,0 +1,2563 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://djarecka.github.io/metadata-schemas/schemas/Patch-seq/">
+      
+      
+        <link rel="prev" href="../Cell-Taxonomy/">
+      
+      
+        <link rel="next" href="../../templates/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Patch-seq (draft) - BICAN Metadata Schemas</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bican-patch-seq-metadata-schema" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="BICAN Metadata Schemas" class="md-header__button md-logo" aria-label="BICAN Metadata Schemas" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BICAN Metadata Schemas
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Patch-seq (draft)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/djarecka/metadata-schemas" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    metadata-schemas
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="BICAN Metadata Schemas" class="md-nav__button md-logo" aria-label="BICAN Metadata Schemas" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BICAN Metadata Schemas
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/djarecka/metadata-schemas" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    metadata-schemas
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schemas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Schemas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Cell-Annotation-and-Taxonomy/Cell%20Annotation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cell Annotation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Library-Minimal-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Library Minimal Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Donor-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human Donor Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Developing-Human-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developing Human Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Developing-NHP-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developing NHP Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Developing-Tissue-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developing Tissue Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Institutional-Certification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Institutional Certification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Macaque-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HMBA Macaque Donor and Tissue Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Cell-Taxonomy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cell Taxonomy (LinkML slots)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patch-seq (draft)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patch-seq (draft)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#diagrams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Diagrams
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Diagrams">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-patch-seq-data-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Patch-seq data model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#record-types-and-their-links" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Record types and their links
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schema-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schema properties
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Schema properties">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#patchedcell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PatchedCell
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patchclampephysrecording" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PatchClampEphysRecording
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#imagestack" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ImageStack
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#neuronreconstruction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NeuronReconstruction
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stimulusset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StimulusSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stimulusprotocol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StimulusProtocol
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#featureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ephysfeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EphysFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#longsquarefeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LongSquareFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#shortsquarefeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ShortSquareFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rampfeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RampFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chirpfeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ChirpFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#morphologyfeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MorphologyFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#celltypemapping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CellTypeMapping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#record-types-from-other-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Record types from other models
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema template (draft)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#diagrams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Diagrams
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Diagrams">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-patch-seq-data-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Patch-seq data model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#record-types-and-their-links" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Record types and their links
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schema-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schema properties
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Schema properties">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#patchedcell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PatchedCell
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patchclampephysrecording" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PatchClampEphysRecording
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#imagestack" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ImageStack
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#neuronreconstruction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NeuronReconstruction
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stimulusset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StimulusSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stimulusprotocol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StimulusProtocol
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#featureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ephysfeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EphysFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#longsquarefeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LongSquareFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#shortsquarefeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ShortSquareFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rampfeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RampFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chirpfeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ChirpFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#morphologyfeatureset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MorphologyFeatureSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#celltypemapping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CellTypeMapping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#record-types-from-other-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Record types from other models
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="bican-patch-seq-metadata-schema">BICAN Patch-seq Metadata Schema</h1>
+<p>Document Status: <em>Draft for review</em></p>
+<p>Version: 0.1</p>
+<p>Date Created: 12-02-2026</p>
+<h2 id="overview">Overview</h2>
+<p>Metadata of the Patch-seq data (macaque striatum, Allen Institute): the patched
+cell, its electrophysiology recording, image stack and reconstruction, the
+stimulus sets, and the electrophysiology, morphology and cell type mapping
+features. One row per field in <a href="Patch-seq.csv"><code>Patch-seq.csv</code></a>.</p>
+<p>Fields of entities reused from the Library Minimal Metadata (barcoded cell
+sample, library aliquot, digital asset) and of the donor are not repeated here.</p>
+<p>The table follows the new BICAN schema template (draft). It is reviewed in this
+Google Sheet, where the second row of each tab explains the columns:
+https://docs.google.com/spreadsheets/d/1glQV0yRzEWfenu-W_dTLwCHBimMu7y81KE4_w_9jgug</p>
+<!-- schema-diagrams-start -->
+<h2 id="diagrams">Diagrams</h2>
+<p><em>Auto-generated from the files in this folder. Do not edit this section manually.</em></p>
+<h3 id="the-patch-seq-data-model">The Patch-seq data model</h3>
+<p>What one patched cell goes through, and where its data end up: the specimen
+chain from the donor to the library pool (purple), the files in the archives
+(DANDI, BIL, NeMO; blue), the feature sets computed from them (light blue), and
+the cell type mapping (orange) to the cell type taxonomy (yellow).</p>
+<p><img alt="The Patch-seq data model" src="entity_process_diagrams/patchseq_data_model.png" /></p>
+<h3 id="record-types-and-their-links">Record types and their links</h3>
+<p>The record types of this schema, the links between them (solid purple arrows, with how many records a link may point to) and which record type is a kind of which (dashed gray arrows). Dashed boxes are record types defined in other models. Drawn from the LinkML model.</p>
+<p><img alt="Record types of the schema and the links between them" src="figures/record_types.png" /></p>
+<!-- schema-diagrams-end -->
+
+<!-- schema-properties-start -->
+<h2 id="schema-properties">Schema properties</h2>
+<p><em>Auto-generated from CSV. Do not edit this section manually.</em></p>
+<p><strong>Status:</strong> Draft for review &middot; <strong>Version:</strong> 0.1 &middot; <strong>Date:</strong> 2026-12-02</p>
+<p>What the columns of the table mean: <a href="../../templates/">BICAN schema template</a></p>
+<h3 id="patchedcell">PatchedCell</h3>
+<p>A single neuron recorded by patch clamp in a brain slice (Pseq Prov: 'Patched Cell', box 5). Its electrophysiology is recorded, it is filled with biocytin for morphology, and its nucleus is extracted for sequencing (into a BarcodedCellSample).</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dissociated cell sample NHash ID</code></td>
+<td>string</td>
+<td>yes</td>
+<td>NIMP generated globally unique identifier for a Dissociated Cell Sample</td>
+</tr>
+<tr>
+<td><code>dissociated cell sample local name</code></td>
+<td>string</td>
+<td>no</td>
+<td>The dissociated cell sample local name of the patched cell (cell_label in the feature files), e.g. QN23.26.018.14.04A.02.</td>
+</tr>
+<tr>
+<td><code>patched cell structure</code></td>
+<td>string</td>
+<td>no</td>
+<td>Ontological structure assigned to a single patched cell.  This is typically assigned and confirmed after imaging.</td>
+</tr>
+<tr>
+<td><code>t_type</code></td>
+<td>Cluster</td>
+<td>no</td>
+<td>The cell's current t-type (transcriptomic type): the taxonomy cluster of its current CellTypeMapping.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="patchclampephysrecording">PatchClampEphysRecording</h3>
+<p>The patch-clamp recording of one patched cell: one NWB file (on DANDI) with the test sweeps and the sweeps of all stimulus sets.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>content_url</code></td>
+<td>string</td>
+<td>no</td>
+<td>Link to the NWB file on DANDI.</td>
+</tr>
+<tr>
+<td><code>acquisition_software</code></td>
+<td>string</td>
+<td>no</td>
+<td>The software that ran the recording, e.g. MIES (Igor Pro).</td>
+</tr>
+<tr>
+<td><code>acquisition_software_version</code></td>
+<td>string</td>
+<td>no</td>
+<td>The version of the acquisition software, e.g. Release_2.7.</td>
+</tr>
+<tr>
+<td><code>stimulus_set_file</code></td>
+<td>string</td>
+<td>no</td>
+<td>The MIES stimulus set file used in the recording, e.g. PS_Stimsets_2023_06_21.</td>
+</tr>
+<tr>
+<td><code>dandi_session_id</code></td>
+<td>string</td>
+<td>no</td>
+<td>The session id of the NWB file on DANDI.</td>
+</tr>
+<tr>
+<td><code>dandi_participant_id</code></td>
+<td>string</td>
+<td>no</td>
+<td>The participant (subject) id of the NWB file on DANDI.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="imagestack">ImageStack</h3>
+<p>A brightfield z-stack (TIF) of one biocytin-filled cell, taken after the slice was fixed and stained (on BIL). A cell can have several, at different magnifications: 10x to locate the cell in the section, 63x for the reconstruction (Pam, 2026-11-06).</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>content_url</code></td>
+<td>string</td>
+<td>no</td>
+<td>Link to the TIF image stack on BIL.</td>
+</tr>
+<tr>
+<td><code>magnification</code></td>
+<td>float</td>
+<td>no</td>
+<td>The magnification of the objective the stack was taken with, e.g. 10 or 63.</td>
+</tr>
+<tr>
+<td><code>cell_specimen_id</code></td>
+<td>string</td>
+<td>no</td>
+<td>The Allen Institute LIMS specimen id of the cell, used as the sample id on BIL, e.g. 965161048.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="neuronreconstruction">NeuronReconstruction</h3>
+<p>The 3D reconstruction of one neuron (SWC file, on BIL), traced from its image stack (automated tracing, then manually corrected).</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>content_url</code></td>
+<td>string</td>
+<td>no</td>
+<td>Link to the SWC file on BIL.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="stimulusset">StimulusSet</h3>
+<p>A kind of stimulus applied in the patch-clamp recording: long square, short square, ramp or chirp (white paper, Table 2 and Figure 3). The same stimulus set is used for many cells; the sweeps a cell actually got are in its NWB file.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Name of the stimulus set, e.g. Long Square, Short Square, Ramp, Chirp.</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>string</td>
+<td>no</td>
+<td>What the stimulus is and what it is used for.</td>
+</tr>
+<tr>
+<td><code>stimulus_type</code></td>
+<td>StimulusType</td>
+<td>yes</td>
+<td>The kind of stimulus.</td>
+</tr>
+<tr>
+<td><code>pulse_duration</code></td>
+<td>float</td>
+<td>no</td>
+<td>Duration of one current injection (e.g. 1 s for long square, 3 ms for short square, 20 s for chirp).</td>
+</tr>
+<tr>
+<td><code>amplitude_description</code></td>
+<td>string</td>
+<td>no</td>
+<td>The current amplitudes used, e.g. for long square (macaque, paper) '-30 to -110 pA in 20 pA steps; rheobase within 10 pA; 30-130 pA above rheobase in 20 pA steps'.</td>
+</tr>
+<tr>
+<td><code>ramp_rate</code></td>
+<td>float</td>
+<td>no</td>
+<td>How fast the current increases. Ramp only.</td>
+</tr>
+<tr>
+<td><code>start_frequency</code></td>
+<td>float</td>
+<td>no</td>
+<td>The frequency at the start of the stimulus. Chirp only.</td>
+</tr>
+<tr>
+<td><code>end_frequency</code></td>
+<td>float</td>
+<td>no</td>
+<td>The frequency at the end of the stimulus. Chirp only.</td>
+</tr>
+<tr>
+<td><code>stimulus_protocols</code></td>
+<td>StimulusProtocol</td>
+<td>no</td>
+<td>The MIES protocols that apply this stimulus set.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="stimulusprotocol">StimulusProtocol</h3>
+<p>One MIES protocol (stimulus code), part of a stimulus set, e.g. X3LP_Rheo (long square steps, 10 pA apart, to find the rheobase). Each protocol has a MIES analysis function that decides the next amplitude for each cell while recording.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The MIES stimulus code, e.g. X3LP_Rheo, X6SP_Rheo, C2CHIRPA180503.</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>string</td>
+<td>no</td>
+<td>What the protocol does, e.g. '1 s steps, 10 pA apart, to find the rheobase'.</td>
+</tr>
+<tr>
+<td><code>analysis_function</code></td>
+<td>string</td>
+<td>no</td>
+<td>The MIES analysis function that runs the protocol and decides the amplitudes, e.g. PSQ_Rheobase, PSQ_DAScale, PSQ_Chirp.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="featureset">FeatureSet</h3>
+<p>The features computed in one feature extraction run for one cell. The run's provenance (software, version, input file) is stated once here, not on each feature.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>software</code></td>
+<td>string</td>
+<td>no</td>
+<td>The software used to compute the features (e.g. IPFX for electrophysiology).</td>
+</tr>
+<tr>
+<td><code>software_version</code></td>
+<td>string</td>
+<td>no</td>
+<td>The version of the software.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ephysfeatureset">EphysFeatureSet</h3>
+<p>The electrophysiology features of one patched cell computed from the responses to one stimulus set in its NWB recording.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stimulus_set</code></td>
+<td>StimulusSet</td>
+<td>yes</td>
+<td>The stimulus set whose sweeps the features were computed from. It must match the feature set class: a LongSquareFeatureSet points to the long square StimulusSet, a ShortSquareFeatureSet to short square, a RampFeatureSet to ramp and a ChirpFeatureSet to chirp. Not enforced by the schema yet.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="longsquarefeatureset">LongSquareFeatureSet</h3>
+<p>Features from the long square sweeps: 1 s current steps from below rest to above rheobase. Includes single AP features at rheobase (_rheo) and at rheobase + ~40 pA (_hero), spike train features, and the cross-sweep features (input resistance, tau, sag, f-I slope, rheobase, resting potential).</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>adp_v_last_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>ADP voltage (only if true ADP exists (dV/dt &gt; 0.5 within 5 ms after spike, followed by further dip)). Sweeps: rheobase. Spike: Value for last spike in sweep.</td>
+</tr>
+<tr>
+<td><code>ahp_delay_5spike</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP trough time (time to AHP relative to start of spike). Sweeps: smallest input producing &gt;=5 spikes. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>ahp_delay_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP trough time (time to AHP relative to start of spike). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>ahp_delay_ratio_5spike</code></td>
+<td>float</td>
+<td>no</td>
+<td>AHP delay ratio (time to AHP/trough (as ratio of ISI, on last ISI)). Sweeps: smallest input producing &gt;=5 spikes. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>ahp_delay_ratio_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AHP delay ratio (time to AHP/trough (as ratio of ISI, on last ISI)). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>downstroke_adapt_ratio</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP downstroke rate (min dV/dt). Spike: Feature value for 4th spike relative to 1st spike.</td>
+</tr>
+<tr>
+<td><code>downstroke_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP downstroke rate (min dV/dt). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>downstroke_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP downstroke rate (min dV/dt). Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>fast_trough_v_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP fast AHP (spike offset, end of fast downstroke). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>fast_trough_v_last_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP fast AHP (spike offset, end of fast downstroke). Sweeps: rheobase. Spike: Value for last spike in sweep.</td>
+</tr>
+<tr>
+<td><code>fast_trough_v_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP fast AHP (spike offset, end of fast downstroke). Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>peak_deltav_5th_adapt_ratio</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP height. Spike: Feature value for 5th spike relative to 1st spike.</td>
+</tr>
+<tr>
+<td><code>peak_deltav_adapt_ratio</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP height. Spike: Feature value for 4th spike relative to 1st spike.</td>
+</tr>
+<tr>
+<td><code>peak_deltav_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP height. Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>peak_deltav_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP height. Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>peak_v_adapt_ratio</code></td>
+<td>float</td>
+<td>no</td>
+<td>Peak of AP. Spike: Feature value for 4th spike relative to 1st spike.</td>
+</tr>
+<tr>
+<td><code>peak_v_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>Peak of AP. Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>peak_v_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>Peak of AP. Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>postap_slope_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>ADP rate (dV/dt 0.5 ms after spike offset). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>postap_slope_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>ADP rate (dV/dt 0.5 ms after spike offset). Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>threshold_v_adapt_ratio</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP threshold. Spike: Feature value for 4th spike relative to 1st spike.</td>
+</tr>
+<tr>
+<td><code>threshold_v_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP threshold. Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>threshold_v_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP threshold. Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>trough_t_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP trough absolute time. Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>trough_t_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP trough absolute time. Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>trough_v_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP trough (minimum voltage during ISI). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>trough_v_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP trough (minimum voltage during ISI). Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>upstroke_adapt_ratio</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke rate (max dV/dt). Spike: Feature value for 4th spike relative to 1st spike.</td>
+</tr>
+<tr>
+<td><code>upstroke_downstroke_ratio_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke/downstroke ratio (If not specified, spike features are for first spike in sweep). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>upstroke_downstroke_ratio_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke/downstroke ratio (If not specified, spike features are for first spike in sweep). Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>upstroke_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke rate (max dV/dt). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>upstroke_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke rate (max dV/dt). Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>width_adapt_ratio</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (FWHM, half-height measured from trough). Spike: Feature value for 4th spike relative to 1st spike.</td>
+</tr>
+<tr>
+<td><code>width_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (FWHM, half-height measured from trough). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>width_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (FWHM, half-height measured from trough). Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>width_rheo_ms</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (FWHM, half-height measured from trough). Sweeps: rheobase. Spike: first spike in the sweep. In ms.</td>
+</tr>
+<tr>
+<td><code>width_suprathresh_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (at half-height measured from threshold). Sweeps: rheobase +40pA or closest. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>width_suprathresh_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (at half-height measured from threshold). Sweeps: rheobase. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>adapt_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>Adaptation index (mean relative change in consecutive ISIs (ordered)). Sweeps: rheobase +40pA or closest.</td>
+</tr>
+<tr>
+<td><code>adapt_mean</code></td>
+<td>float</td>
+<td>no</td>
+<td>Adaptation index (mean relative change in consecutive ISIs (ordered)). Sweeps: mean (probably across sweeps; the lookup lists _mean without a description).</td>
+</tr>
+<tr>
+<td><code>avg_rate_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>Mean firing rate. Sweeps: rheobase +40pA or closest.</td>
+</tr>
+<tr>
+<td><code>avg_rate_max</code></td>
+<td>float</td>
+<td>no</td>
+<td>Mean firing rate. Sweeps: maximum (probably across sweeps; the lookup lists _max without a description).</td>
+</tr>
+<tr>
+<td><code>avg_rate_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>Mean firing rate. Sweeps: rheobase.</td>
+</tr>
+<tr>
+<td><code>first_isi_inv_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>Initial firing rate (inverse of first ISI). Sweeps: rheobase +40pA or closest.</td>
+</tr>
+<tr>
+<td><code>first_isi_inv_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>Initial firing rate (inverse of first ISI). Sweeps: rheobase.</td>
+</tr>
+<tr>
+<td><code>first_isi_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>First interspike interval. Sweeps: rheobase.</td>
+</tr>
+<tr>
+<td><code>ir_late_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>Irregularity ratio (largest relative change in consecutive ISIs (unordered, last 500 ms only)). Sweeps: rheobase +40pA or closest.</td>
+</tr>
+<tr>
+<td><code>ir_late_mean</code></td>
+<td>float</td>
+<td>no</td>
+<td>Irregularity ratio (largest relative change in consecutive ISIs (unordered, last 500 ms only)). Sweeps: mean (probably across sweeps; the lookup lists _mean without a description).</td>
+</tr>
+<tr>
+<td><code>isi_cv_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>ISI coefficient of variation. Sweeps: rheobase +40pA or closest.</td>
+</tr>
+<tr>
+<td><code>isi_cv_mean</code></td>
+<td>float</td>
+<td>no</td>
+<td>ISI coefficient of variation. Sweeps: mean (probably across sweeps; the lookup lists _mean without a description).</td>
+</tr>
+<tr>
+<td><code>last_spike_t_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>Time of last spike in 1s step. Sweeps: rheobase +40pA or closest.</td>
+</tr>
+<tr>
+<td><code>latency_hero</code></td>
+<td>float</td>
+<td>no</td>
+<td>Latency (stimulus onset to first spike threshold). Sweeps: rheobase +40pA or closest.</td>
+</tr>
+<tr>
+<td><code>latency_rheo</code></td>
+<td>float</td>
+<td>no</td>
+<td>Latency (stimulus onset to first spike threshold). Sweeps: rheobase.</td>
+</tr>
+<tr>
+<td><code>fi_fit_slope</code></td>
+<td>float</td>
+<td>no</td>
+<td>F-I slope.</td>
+</tr>
+<tr>
+<td><code>input_resistance</code></td>
+<td>float</td>
+<td>no</td>
+<td>Input resistance (calculated from peak hyperpolarization).</td>
+</tr>
+<tr>
+<td><code>input_resistance_mohm_qc</code></td>
+<td>float</td>
+<td>no</td>
+<td>Input resistance from QC. Not in the lookup.</td>
+</tr>
+<tr>
+<td><code>input_resistance_ss</code></td>
+<td>float</td>
+<td>no</td>
+<td>Input resistance (calculated from steady-state hyperpolarization).</td>
+</tr>
+<tr>
+<td><code>rheobase_i</code></td>
+<td>float</td>
+<td>no</td>
+<td>Rheobase.</td>
+</tr>
+<tr>
+<td><code>sag</code></td>
+<td>float</td>
+<td>no</td>
+<td>Sag fraction.</td>
+</tr>
+<tr>
+<td><code>sag_area</code></td>
+<td>float</td>
+<td>no</td>
+<td>Sag integral (integrated area of sag peak (below steady-state)).</td>
+</tr>
+<tr>
+<td><code>sag_area_depol</code></td>
+<td>float</td>
+<td>no</td>
+<td>Sag integral for a depolarizing step (probably). Not in the lookup.</td>
+</tr>
+<tr>
+<td><code>sag_depol</code></td>
+<td>float</td>
+<td>no</td>
+<td>Sag fraction for a depolarizing step (probably). Not in the lookup.</td>
+</tr>
+<tr>
+<td><code>sag_ratio</code></td>
+<td>float</td>
+<td>no</td>
+<td>Sag ratio. Not in the lookup.</td>
+</tr>
+<tr>
+<td><code>sag_tau</code></td>
+<td>float</td>
+<td>no</td>
+<td>Sag time constant (exponential fit of relaxation to steady-state after sag peak).</td>
+</tr>
+<tr>
+<td><code>sag_tau_depol</code></td>
+<td>float</td>
+<td>no</td>
+<td>Sag time constant for a depolarizing step (probably). Not in the lookup.</td>
+</tr>
+<tr>
+<td><code>tau</code></td>
+<td>float</td>
+<td>no</td>
+<td>Membrane time constant.</td>
+</tr>
+<tr>
+<td><code>v_baseline</code></td>
+<td>float</td>
+<td>no</td>
+<td>Resting membrane potential.</td>
+</tr>
+<tr>
+<td><code>v_baseline_fi</code></td>
+<td>float</td>
+<td>no</td>
+<td>Baseline membrane potential of the f-I (long square) sweeps (probably). Not in the lookup.</td>
+</tr>
+<tr>
+<td><code>vm_for_sag</code></td>
+<td>float</td>
+<td>no</td>
+<td>N/A (not really a cell feature) (peak response of sweep chosen for sag analysis (closest to -100 mV)).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="shortsquarefeatureset">ShortSquareFeatureSet</h3>
+<p>Features from the short square sweeps: 3 ms current pulses at the lowest amplitude that elicits one action potential (_short_square).</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>downstroke_short_square</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP downstroke rate (min dV/dt). Sweeps: mean across short square sweeps at minimum spiking current. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>peak_deltav_short_square</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP height. Sweeps: mean across short square sweeps at minimum spiking current. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>threshold_v_short_square</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP threshold. Sweeps: mean across short square sweeps at minimum spiking current. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>upstroke_downstroke_ratio_short_square</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke/downstroke ratio (If not specified, spike features are for first spike in sweep). Sweeps: mean across short square sweeps at minimum spiking current. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>upstroke_short_square</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke rate (max dV/dt). Sweeps: mean across short square sweeps at minimum spiking current. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>width_short_square</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (FWHM, half-height measured from trough). Sweeps: mean across short square sweeps at minimum spiking current. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>width_suprathresh_short_square</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (at half-height measured from threshold). Sweeps: mean across short square sweeps at minimum spiking current. Spike: first spike in the sweep.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="rampfeatureset">RampFeatureSet</h3>
+<p>Features from the ramp sweeps: current increasing slowly (25 pA/s) until the cell fires (_ramp).</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>downstroke_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP downstroke rate (min dV/dt). Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>peak_deltav_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP height. Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>postap_slope_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>ADP rate (dV/dt 0.5 ms after spike offset). Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>threshold_v_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP threshold. Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>trough_v_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP trough (minimum voltage during ISI). Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>upstroke_downstroke_ratio_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke/downstroke ratio (If not specified, spike features are for first spike in sweep). Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>upstroke_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP upstroke rate (max dV/dt). Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>width_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (FWHM, half-height measured from trough). Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>width_suprathresh_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>AP width (at half-height measured from threshold). Sweeps: mean across ramp sweeps. Spike: first spike in the sweep.</td>
+</tr>
+<tr>
+<td><code>threshold_i_ramp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Slow ramp rheobase (current at spike onset (only for ramp sweeps)). Sweeps: mean across ramp sweeps.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chirpfeatureset">ChirpFeatureSet</h3>
+<p>Features from the chirp sweeps: a sinusoidal current with increasing frequency (0.2-40 Hz in 20 s), used to measure the impedance and phase response (_chirp).</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>v_baseline_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Baseline membrane potential of the chirp sweeps (probably). Not in the lookup.</td>
+</tr>
+<tr>
+<td><code>freq_3db_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Frequency where Z is 3dB less than at 0 freq. Sweeps: mean across chirp sweeps.</td>
+</tr>
+<tr>
+<td><code>low_freq_impedance_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Low freq impedance. Sweeps: mean across chirp sweeps.</td>
+</tr>
+<tr>
+<td><code>peak_freq_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Frequency for maximum impedance (Z) response. Sweeps: mean across chirp sweeps.</td>
+</tr>
+<tr>
+<td><code>peak_impedance_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Peak impedance. Sweeps: mean across chirp sweeps.</td>
+</tr>
+<tr>
+<td><code>peak_ratio_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Max Z relative to 0-frequency Z. Sweeps: mean across chirp sweeps.</td>
+</tr>
+<tr>
+<td><code>phase_low_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Phase response at 0 freq. Sweeps: mean across chirp sweeps.</td>
+</tr>
+<tr>
+<td><code>phase_peak_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Phase response at maximum impedance frequency. Sweeps: mean across chirp sweeps.</td>
+</tr>
+<tr>
+<td><code>sync_freq_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Frequency where phase response crosses 0. Sweeps: mean across chirp sweeps.</td>
+</tr>
+<tr>
+<td><code>total_inductive_phase_chirp</code></td>
+<td>float</td>
+<td>no</td>
+<td>Integrated area of positive phase response region (at low frequencies if it exists). Sweeps: mean across chirp sweeps.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="morphologyfeatureset">MorphologyFeatureSet</h3>
+<p>The morphology features of one neuron, computed from its reconstruction.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>neurite_sholl_pc0</code></td>
+<td>float</td>
+<td>no</td>
+<td>Neurite Sholl pc 0.</td>
+</tr>
+<tr>
+<td><code>neurite_sholl_pc1</code></td>
+<td>float</td>
+<td>no</td>
+<td>Neurite Sholl pc 1.</td>
+</tr>
+<tr>
+<td><code>axon_sholl_pc0</code></td>
+<td>float</td>
+<td>no</td>
+<td>Axon Sholl pc 0.</td>
+</tr>
+<tr>
+<td><code>axon_sholl_pc1</code></td>
+<td>float</td>
+<td>no</td>
+<td>Axon Sholl pc 1.</td>
+</tr>
+<tr>
+<td><code>dendrite_sholl_pc0</code></td>
+<td>float</td>
+<td>no</td>
+<td>Dendrite Sholl pc 0.</td>
+</tr>
+<tr>
+<td><code>dendrite_sholl_pc1</code></td>
+<td>float</td>
+<td>no</td>
+<td>Dendrite Sholl pc 1.</td>
+</tr>
+<tr>
+<td><code>axon_bias_dorsal</code></td>
+<td>float</td>
+<td>no</td>
+<td>Vertical axon bias.</td>
+</tr>
+<tr>
+<td><code>axon_bias_medial</code></td>
+<td>float</td>
+<td>no</td>
+<td>Horizontal axon bias.</td>
+</tr>
+<tr>
+<td><code>axon_exit_distance</code></td>
+<td>float</td>
+<td>no</td>
+<td>Axon exit distance.</td>
+</tr>
+<tr>
+<td><code>axon_exit_theta_coronal</code></td>
+<td>float</td>
+<td>no</td>
+<td>Axon exit theta.</td>
+</tr>
+<tr>
+<td><code>axon_extent_dorsal</code></td>
+<td>float</td>
+<td>no</td>
+<td>Vertical axon extent.</td>
+</tr>
+<tr>
+<td><code>axon_extent_medial</code></td>
+<td>float</td>
+<td>no</td>
+<td>Horizontal axon extent.</td>
+</tr>
+<tr>
+<td><code>axon_max_branch_order</code></td>
+<td>integer</td>
+<td>no</td>
+<td>Max axon branch order.</td>
+</tr>
+<tr>
+<td><code>axon_max_euclidean_distance</code></td>
+<td>float</td>
+<td>no</td>
+<td>Max axon euclidean distance.</td>
+</tr>
+<tr>
+<td><code>axon_max_path_distance</code></td>
+<td>float</td>
+<td>no</td>
+<td>Max axon path distance.</td>
+</tr>
+<tr>
+<td><code>axon_mean_contraction</code></td>
+<td>float</td>
+<td>no</td>
+<td>Mean axon contraction.</td>
+</tr>
+<tr>
+<td><code>axon_num_branches</code></td>
+<td>integer</td>
+<td>no</td>
+<td>Number of axon branches.</td>
+</tr>
+<tr>
+<td><code>axon_soma_percentile_dorsal</code></td>
+<td>float</td>
+<td>no</td>
+<td>Vertical axon soma percentile.</td>
+</tr>
+<tr>
+<td><code>axon_soma_percentile_medial</code></td>
+<td>float</td>
+<td>no</td>
+<td>Horizontal axon soma percentile.</td>
+</tr>
+<tr>
+<td><code>axon_total_length</code></td>
+<td>float</td>
+<td>no</td>
+<td>Axon total length.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_bias_dorsal</code></td>
+<td>float</td>
+<td>no</td>
+<td>Vertical basal bias.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_bias_medial</code></td>
+<td>float</td>
+<td>no</td>
+<td>Horizontal basal bias.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_calculate_number_of_stems</code></td>
+<td>integer</td>
+<td>no</td>
+<td>Number basal stems exiting soma.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_extent_dorsal</code></td>
+<td>float</td>
+<td>no</td>
+<td>Vertical basal extent.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_extent_medial</code></td>
+<td>float</td>
+<td>no</td>
+<td>Horizontal basal extent.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_max_branch_order</code></td>
+<td>integer</td>
+<td>no</td>
+<td>Max basal branch order.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_max_euclidean_distance</code></td>
+<td>float</td>
+<td>no</td>
+<td>Max basal euclidean distance.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_max_path_distance</code></td>
+<td>float</td>
+<td>no</td>
+<td>Max basal path distance.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_mean_contraction</code></td>
+<td>float</td>
+<td>no</td>
+<td>Mean basal contraction.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_mean_diameter</code></td>
+<td>float</td>
+<td>no</td>
+<td>Mean basal diameter.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_num_branches</code></td>
+<td>integer</td>
+<td>no</td>
+<td>Number of basal branches.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_soma_percentile_dorsal</code></td>
+<td>float</td>
+<td>no</td>
+<td>Vertical basal soma percentile.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_soma_percentile_medial</code></td>
+<td>float</td>
+<td>no</td>
+<td>Horizontal basal soma percentile.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_stem_exit_medial_lateral</code></td>
+<td>float</td>
+<td>no</td>
+<td>Basal stem exit medial/lateral.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_stem_exit_dorsal</code></td>
+<td>float</td>
+<td>no</td>
+<td>Basal stem exit dorsal.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_stem_exit_ventral</code></td>
+<td>float</td>
+<td>no</td>
+<td>Basal stem exit ventral.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_total_length</code></td>
+<td>float</td>
+<td>no</td>
+<td>Basal total length.</td>
+</tr>
+<tr>
+<td><code>basal_dendrite_total_surface_area</code></td>
+<td>float</td>
+<td>no</td>
+<td>Basal total surface area.</td>
+</tr>
+<tr>
+<td><code>soma_surface_area</code></td>
+<td>float</td>
+<td>no</td>
+<td>Soma surface area.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="celltypemapping">CellTypeMapping</h3>
+<p>The result of mapping one patched cell's transcriptome to a cell type taxonomy with MapMyCells: the cluster it was mapped to, with the MapMyCells confidence values.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mapping_method</code></td>
+<td>string</td>
+<td>no</td>
+<td>The MapMyCells algorithm used, e.g. hierarchical approximate nearest neighbor (HANN).</td>
+</tr>
+<tr>
+<td><code>cluster_accession_id</code></td>
+<td>string</td>
+<td>no</td>
+<td>The accession id of the cluster as given in the MMC table, e.g. CS20250428_CLUST_0949.</td>
+</tr>
+<tr>
+<td><code>bootstrapping_probability</code></td>
+<td>float</td>
+<td>no</td>
+<td>Fraction of the bootstrap iterations that chose this cluster (probably; MapMyCells documentation, to confirm with Scott).</td>
+</tr>
+<tr>
+<td><code>aggregate_probability</code></td>
+<td>float</td>
+<td>no</td>
+<td>Product of the bootstrapping probabilities from the top level down to the cluster (probably; to confirm with Scott).</td>
+</tr>
+<tr>
+<td><code>correlation_coefficient</code></td>
+<td>float</td>
+<td>no</td>
+<td>Correlation between the cell and the cluster, on the marker genes (probably; to confirm with Scott).</td>
+</tr>
+<tr>
+<td><code>mapped_cluster</code></td>
+<td>Cluster</td>
+<td>yes</td>
+<td>The taxonomy cluster that the cell was mapped to (cell_taxonomy Cluster).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="record-types-from-other-models">Record types from other models</h3>
+<p>Linked to from this schema; their fields are defined in their own model.</p>
+<table>
+<thead>
+<tr>
+<th>Record type</th>
+<th>Model</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DissociatedCellSample</td>
+<td>Library Generation</td>
+<td>A sample of dissociated cells (for Patch-seq: one patched cell).</td>
+</tr>
+<tr>
+<td>BarcodedCellSample</td>
+<td>Library Generation</td>
+<td>The patched cell's nucleus, barcoded for sequencing.</td>
+</tr>
+<tr>
+<td>LibraryAliquot</td>
+<td>Library Generation</td>
+<td>An aliquot of the patched cell's sequencing library.</td>
+</tr>
+<tr>
+<td>DigitalAsset</td>
+<td>Library Generation</td>
+<td>A file or set of files, e.g. the FASTQ files of a library aliquot on NeMO.</td>
+</tr>
+<tr>
+<td>Cluster</td>
+<td>Cell Taxonomy</td>
+<td>A cluster of a cell type taxonomy.</td>
+</tr>
+<tr>
+<td>CellTypeTaxonomy</td>
+<td>Cell Taxonomy</td>
+<td>A cell type taxonomy.</td>
+</tr>
+</tbody>
+</table>
+<!-- schema-properties-end -->
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
