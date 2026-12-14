@@ -35,4 +35,4 @@ linkml:
     prefixes: {name: 8_LinkML_Prefixes, gid: "182414035"}
     subsets: {name: 9_LinkML_Subsets, gid: "1145755740"}
     enums: {name: 10_LinkML_Enums, gid: "388404988"}
-  diagram: figures/patchseq_classes.png
+  diagram: figures/record_types.png

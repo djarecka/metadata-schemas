@@ -5,6 +5,9 @@ repo_name: metadata-schemas
 edit_uri: edit/doc-automation/docs/
 
 docs_dir: docs
+# MkDocs leaves out a top-level templates/ folder by default; here it is the schema template.
+exclude_docs: |
+  !/templates/
 
 theme:
   name: material

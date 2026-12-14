@@ -220,6 +220,21 @@ by row into one table, chosen in the schema's config file under
 [`config/schemas/`](../../config/schemas/). The other tabs are read by the
 models repository.
 
+## Schema README
+
+Each schema folder in `docs/schemas/<Schema>/` has a README, which is the
+schema's page on the documentation site. People write only the top of it; the
+rest is generated (`scripts/generate_schema_readme.py`, run by the workflows
+whenever the table changes):
+
+| Section | Written by | Content |
+|---|---|---|
+| Title, status, version, date | the authors | |
+| **Overview** | the authors | What the schema describes and what it is for, and whether this is a first review or a revision (and what changed). A new schema's README starts with a placeholder here. |
+| **Diagrams** | generated | The workflow diagrams in `entity_process_diagrams/` (only the `current_*` ones, if some are named so; images are shown, PDFs linked; a caption can go in `<same name>.txt`, whose first line `# Title` sets the title), and the record type diagram `figures/record_types.png` when the schema has a LinkML model. |
+| **Schema properties** | generated | One table per record type, with the record type's description from the Classes tab: Property, Type, Required, Description. The other columns stay in the CSV. Record types the schema links to but that are defined in another model are listed at the end. |
+| Changelog (optional) | the authors | |
+
 ## Alias authorities
 
 Prefixes used in the **Aliases** column. Add a row here before using a new one.

@@ -17,7 +17,8 @@ python3 "$SCRIPT" \
 python3 "$SCRIPT" \
   "docs/schemas/Library-Minimal-Metadata" \
   --related-model-label "Library Generation Model" \
-  --related-model-url "https://brain-bican.github.io/models/index_library_generation/"
+  --related-model-url "https://brain-bican.github.io/models/index_library_generation/" \
+  --diagrams
 
 python3 "$SCRIPT" \
   "docs/schemas/Donor-Metadata/Donor_Metadata.csv" \
@@ -111,7 +112,8 @@ if [ -f "docs/schemas/Patch-seq/Patch-seq.csv" ]; then
     --status "Draft for review" \
     --version "0.1" \
     --date "2026-12-02" \
-    --readme "docs/schemas/Patch-seq/README.md"
+    --readme "docs/schemas/Patch-seq/README.md" \
+    --diagrams
 fi
 
 python3 "$(dirname "$SCRIPT")/sync_index_intro.py" README.md docs/index.md
