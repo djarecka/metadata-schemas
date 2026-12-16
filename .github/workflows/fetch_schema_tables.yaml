@@ -77,7 +77,11 @@ jobs:
         run: |
           LABEL="${SCHEMA:-all}"
           echo "LABEL=$LABEL" >> "$GITHUB_ENV"
-          echo "PR_BRANCH=sheets-fetch/${LABEL}-$(date -u +%Y%m%d%H%M%S)" >> "$GITHUB_ENV"
+          # One fixed branch per schema: a new run updates the same open pull request, so the
+          # links to its README files (in the review sheet's Instructions tab and the instructions
+          # Doc) keep working. After the PR is merged the branch is deleted (delete-branch) and the
+          # links must point to the base branch instead (docs/templates/README.md, Review links).
+          echo "PR_BRANCH=sheets-fetch/${LABEL}" >> "$GITHUB_ENV"
 
       # Opens nothing when the fetched tables match what is already committed.
       - name: Open a pull request

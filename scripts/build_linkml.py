@@ -20,8 +20,13 @@ schema's config file::
 The template's rules (docs/templates/README.md): rows with an empty LinkML Class
 are not modeled yet and are left out; an empty LinkML Slot Name is the BICAN
 Field Name in snake_case; LinkML Shared Field TRUE makes a schema-level slot,
-otherwise a class attribute. The YAML is built with schemasheets; slots that an
-imported model already defines are removed (as bkbit's bican_fix does).
+otherwise a class attribute. A relation of the Relations tab is a schema-level
+slot (defined by its row with an empty Class, or by an imported model), which
+the classes use through slot_usage. An alias with a
+resource prefix (`AIT:index`) is the field's name in that resource, a LinkML
+local name; one without a prefix stays an alias. The YAML is built with
+schemasheets; slots that an imported model already defines are removed (as
+bkbit's bican_fix does).
 
 The YAML goes to build/<schema_name>/ (not published here: the LinkML model
 lives in brain-bican/models). The diagram shows the record types this schema
@@ -100,6 +105,10 @@ def write_schemasheets(tsv: Path, fields: list[dict], classes: list[dict], relat
         "required": ("required", ""), "recommended": ("recommended", ""), "multivalued": ("multivalued", ""),
         "minimum_value": ("minimum_value", ""), "maximum_value": ("maximum_value", ""),
         "aliases": ("aliases", 'internal_separator: "|"'), "in_subset": ("in_subset", 'internal_separator: "|"'),
+        "pattern": ("pattern", ""),
+        "exact_mappings": ("exact_mappings", 'internal_separator: "|"'),
+        "close_mappings": ("close_mappings", 'internal_separator: "|"'),
+        "related_mappings": ("related_mappings", 'internal_separator: "|"'),
         "title": ("title", ""),
         "unit": ("annotations", "inner_key: unit"),
         "example": ("annotations", "inner_key: example"),
@@ -122,6 +131,8 @@ def write_schemasheets(tsv: Path, fields: list[dict], classes: list[dict], relat
             "multivalued": r.get("Multivalued", ""),
             "minimum_value": r.get("Min Value", ""), "maximum_value": r.get("Max Value", ""),
             "aliases": r.get("Aliases", ""), "in_subset": r.get("Subsets", ""),
+            "pattern": r.get("Pattern", ""), "exact_mappings": r.get("Exact Mappings", ""),
+            "close_mappings": r.get("Close Mappings", ""), "related_mappings": r.get("Related Mappings", ""),
             "title": r["BICAN Field Name"] if r["BICAN Field Name"] != r["_slot"] else "",
             "unit": r.get("Unit", ""), "example": r.get("Data Example", ""),
             "statistical_variable_type": r.get("Statistical Variable Type", ""),
@@ -137,16 +148,31 @@ def write_schemasheets(tsv: Path, fields: list[dict], classes: list[dict], relat
     write_tsv(tsv / "Slots.tsv", cols, [spec[c][0] for c in cols], [spec[c][1] for c in cols],
               [slot_row(r) for r in rows])
 
+    # Relations: schema-level slots. A row with an empty Class defines the slot; the
+    # class rows become slot_usage.
+    rel_annotation_cols = [c for c in (relations[0] if relations else {}) if c.startswith("Annotation:")]
     rel_rows = []
     for r in relations:
-        if not r.get("Class"):
-            continue                   # a relation's own definition: the slot comes from an imported model
-        many = "|" in r["Target Class"]
-        rel_rows.append({"class": r["Class"], "slot": r["Relation"], "description": r.get("Description", ""),
-                         "range": "" if many else r["Target Class"], "any_of": r["Target Class"] if many else "",
-                         "required": r.get("Required", ""), "multivalued": r.get("Multivalued", "")})
-    rcols = ["class", "slot", "description", "range", "any_of", "required", "multivalued"]
-    write_tsv(tsv / "Relations.tsv", rcols, rcols, ["", "", "", "", "inner_key: range", "", ""], rel_rows)
+        targets = r.get("Target Class", "")
+        many = "|" in targets
+        out = {"class": r.get("Class", ""), "slot": r["Relation"], "description": r.get("Description", ""),
+               "range": "" if many else targets, "any_of": targets if many else "",
+               "required": r.get("Required", ""), "recommended": r.get("Recommended", ""),
+               "multivalued": r.get("Multivalued", ""), "inverse": r.get("Inverse", ""),
+               "in_subset": r.get("Subsets", ""),
+               "exact_mappings": r.get("Exact Mappings", "") or r.get("Mappings", "")}
+        for c in rel_annotation_cols:
+            out[snake_case(c[len("Annotation:"):])] = r.get(c, "")
+        rel_rows.append(out)
+    rspec = {"class": ("class", ""), "slot": ("slot", ""), "description": ("description", ""), "range": ("range", ""), "any_of": ("any_of", "inner_key: range"),
+             "required": ("required", ""), "recommended": ("recommended", ""), "multivalued": ("multivalued", ""),
+             "inverse": ("inverse", ""), "in_subset": ("in_subset", 'internal_separator: "|"'),
+             "exact_mappings": ("exact_mappings", 'internal_separator: "|"')}
+    for c in rel_annotation_cols:
+        key = snake_case(c[len("Annotation:"):])
+        rspec[key] = ("annotations", f"inner_key: {key}")
+    rcols = list(rspec)
+    write_tsv(tsv / "Relations.tsv", rcols, [rspec[c][0] for c in rcols], [rspec[c][1] for c in rcols], rel_rows)
 
     extra = {c["Class Name"]: c for c in linkml["classes"]}
     unknown = set(extra) - {c["Class Name"] for c in classes}
@@ -156,12 +182,15 @@ def write_schemasheets(tsv: Path, fields: list[dict], classes: list[dict], relat
     own_models = {c.get("Source Model", "") for c in classes if c["Class Name"] in used}
     if len(own_models) != 1:
         raise fetch.ConfigError(f"the fields belong to classes of several models: {sorted(own_models)}")
-    class_rows = [{"class": c["Class Name"], "description": c.get("Description", ""), "is_a": c.get("Parent Class", ""),
-                   "mixins": extra.get(c["Class Name"], {}).get("Mixins", ""),
-                   "abstract": tf(extra.get(c["Class Name"], {}).get("Abstract", ""))}
-                  for c in classes if c.get("Source Model", "") in own_models]
-    ccols = ["class", "description", "is_a", "mixins", "abstract"]
-    write_tsv(tsv / "Classes.tsv", ccols, ccols, ["", "", "", 'internal_separator: "|"', ""], class_rows)
+    def class_row(c: dict) -> dict:
+        x = extra.get(c["Class Name"], {})
+        return {"class": c["Class Name"], "description": c.get("Description", ""), "is_a": c.get("Parent Class", ""),
+                "mixins": x.get("Mixins", ""), "abstract": tf(x.get("Abstract", "")), "aliases": x.get("Aliases", ""),
+                "exact_mappings": x.get("Exact Mappings", ""), "close_mappings": x.get("Close Mappings", "")}
+    class_rows = [class_row(c) for c in classes if c.get("Source Model", "") in own_models]
+    ccols = ["class", "description", "is_a", "mixins", "abstract", "aliases", "exact_mappings", "close_mappings"]
+    sep = 'internal_separator: "|"'
+    write_tsv(tsv / "Classes.tsv", ccols, ccols, ["", "", "", sep, "", sep, sep, sep], class_rows)
 
     if len(linkml["schema"]) != 1:
         raise fetch.ConfigError(f"the LinkML Schema tab must have one row, it has {len(linkml['schema'])}")
@@ -174,11 +203,32 @@ def write_schemasheets(tsv: Path, fields: list[dict], classes: list[dict], relat
               [{"prefix": p["Prefix"], "uri": p["URI"]} for p in linkml["prefixes"]])
     write_tsv(tsv / "Subsets.tsv", ["subset", "description"], ["subset", "description"], ["", ""],
               [{"subset": x["Subset"], "description": x["Description"]} for x in linkml["subsets"]])
-    write_tsv(tsv / "Enums.tsv", ["enum", "value", "description", "meaning"],
-              ["enum", "permissible_value", "description", "meaning"], ["", "", "", ""],
-              [{"enum": e["Enum"], "value": e["Value"], "description": e["Description"],
-                "meaning": e.get("Meaning", "")} for e in linkml["enums"]])
+    write_tsv(tsv / "Enums.tsv", ["enum", "value", "description"],
+              ["enum", "permissible_value", "description"], ["", "", ""],
+              [{"enum": e["Enum"], "value": e["Value"], "description": e["Description"]} for e in linkml["enums"]])
     return rows, skipped
+
+
+PREFIXED = re.compile(r"^([A-Za-z][A-Za-z0-9_]*):(.+)$")
+
+
+def aliases_to_local_names(schema) -> None:
+    """An alias written 'SOURCE:name' is the element's name in SOURCE: a LinkML local
+    name. One without a prefix (or a second one from the same source) stays an alias."""
+    from linkml_runtime.linkml_model.meta import LocalName
+
+    elements = list(schema.classes.values()) + list(schema.slots.values())
+    for c in schema.classes.values():
+        elements += list(c.attributes.values()) + list(c.slot_usage.values())
+    for el in elements:
+        keep = []
+        for alias in el.aliases or []:
+            m = PREFIXED.match(alias)
+            if m and m.group(1) not in el.local_names:
+                el.local_names[m.group(1)] = LocalName(local_name_source=m.group(1), local_name_value=m.group(2))
+            else:
+                keep.append(alias)
+        el.aliases = keep
 
 
 def build_yaml(tsv: Path, build: Path) -> Path:
@@ -187,6 +237,7 @@ def build_yaml(tsv: Path, build: Path) -> Path:
     from schemasheets.schemamaker import SchemaMaker
 
     schema = SchemaMaker().create_schema([str(p) for p in sorted(tsv.glob("*.tsv"))])
+    aliases_to_local_names(schema)
     imported = set()
     for imp in schema.imports:
         if (build / f"{imp}.yaml").exists():
