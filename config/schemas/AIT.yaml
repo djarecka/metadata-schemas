@@ -1,0 +1,39 @@
+# Cell Taxonomy (AIT) schema: draft v0.1 for review, in the BICAN schema template
+# (docs/templates/). Built from the AIT model sheet "AIT_table_mowg_paper"
+# (models/ait_review/review_sheet/make_review_sheet.py); the field definitions
+# follow the AIT schema (AllenInstitute/AllenInstituteTaxonomy, schema/AIT_schema.csv).
+
+schema_name: AIT
+gsheet_id: "1qoKFeKvNX4HbNE1YQDTKRfvfWT6M7PQFs0KEE5ZHTFI"
+
+# Row 2 of every tab explains the columns; it is not published.
+description_row: true
+
+tabs:
+  # The version being published: for a new version, change both gids and names.
+  - name: 2_Fields
+    gid: "2"
+    join:                          # the other half of each row (identifiers, LinkML names)
+      name: 5_LinkML_Fields
+      gid: "5"
+    output: AIT.csv
+  - name: 3_Classes
+    gid: "3"
+    output: AIT_Classes.csv
+  - name: 4_Relations
+    gid: "4"
+    output: AIT_Relations.csv
+
+# Build the LinkML model from the sheet (scripts/build_linkml.py) and draw the
+# record type diagram shown in docs/schemas/AIT/README.md.
+linkml:
+  fields: AIT.csv
+  classes: AIT_Classes.csv
+  relations: AIT_Relations.csv
+  tabs:
+    classes: {name: 6_LinkML_Classes, gid: "6"}
+    schema: {name: 7_LinkML_Schema, gid: "7"}
+    prefixes: {name: 8_LinkML_Prefixes, gid: "8"}
+    subsets: {name: 9_LinkML_Subsets, gid: "9"}
+    enums: {name: 10_LinkML_Enums, gid: "10"}
+  diagram: figures/record_types.png

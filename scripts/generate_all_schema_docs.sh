@@ -116,6 +116,18 @@ if [ -f "docs/schemas/Patch-seq/Patch-seq.csv" ]; then
     --diagrams
 fi
 
+# AIT (Cell Taxonomy, AIT schema) is in the BICAN schema template as well
+# (config/schemas/AIT.yaml). Skipped until the first fetch has brought the table in.
+if [ -f "docs/schemas/AIT/AIT.csv" ]; then
+  python3 "$SCRIPT" \
+    "docs/schemas/AIT/AIT.csv" \
+    --status "Draft for review" \
+    --version "0.1" \
+    --date "2026-12-22" \
+    --readme "docs/schemas/AIT/README.md" \
+    --diagrams
+fi
+
 python3 "$(dirname "$SCRIPT")/sync_index_intro.py" README.md docs/index.md
 
 echo "Done."
