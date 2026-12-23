@@ -1,0 +1,6 @@
+# The Patch-seq data model
+
+What one patched cell goes through, and where its data end up: the specimen
+chain from the donor to the library pool (purple), the files in the archives
+(DANDI, BIL, NeMO; blue), the feature sets computed from them (light blue), and
+the cell type mapping (orange) to the cell type taxonomy (yellow).

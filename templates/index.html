@@ -1,0 +1,1954 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://djarecka.github.io/metadata-schemas/templates/">
+      
+      
+        <link rel="prev" href="../schemas/Patch-seq/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Schema template (draft) - BICAN Metadata Schemas</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bican-schema-template" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="BICAN Metadata Schemas" class="md-header__button md-logo" aria-label="BICAN Metadata Schemas" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BICAN Metadata Schemas
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Schema template (draft)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/djarecka/metadata-schemas" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    metadata-schemas
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="BICAN Metadata Schemas" class="md-nav__button md-logo" aria-label="BICAN Metadata Schemas" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BICAN Metadata Schemas
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/djarecka/metadata-schemas" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    metadata-schemas
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schemas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Schemas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Cell-Annotation-and-Taxonomy/Cell%20Annotation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cell Annotation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Library-Minimal-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Library Minimal Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Donor-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human Donor Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Developing-Human-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developing Human Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Developing-NHP-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developing NHP Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Developing-Tissue-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developing Tissue Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Institutional-Certification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Institutional Certification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Macaque-Metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HMBA Macaque Donor and Tissue Metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Cell-Taxonomy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cell Taxonomy (LinkML slots)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/Patch-seq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patch-seq (draft)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schemas/AIT/README.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cell Taxonomy, AIT (draft)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema template (draft)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema template (draft)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fields
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proposed Fields
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkml-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Fields
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkml-tabs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML tabs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LinkML tabs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#linkml-classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Classes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linkml-schema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Schema
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linkml-prefixes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Prefixes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linkml-subsets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Subsets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linkml-enums" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Enums
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#google-sheet-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Google Sheet layout
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schema-readme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schema README
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#alias-authorities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alias authorities
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#changes-from-the-earlier-nimp-aligned-tables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changes from the earlier NIMP-aligned tables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open points
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fields
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proposed Fields
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkml-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Fields
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkml-tabs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML tabs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LinkML tabs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#linkml-classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Classes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linkml-schema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Schema
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linkml-prefixes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Prefixes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linkml-subsets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Subsets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linkml-enums" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LinkML Enums
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#google-sheet-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Google Sheet layout
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schema-readme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schema README
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#alias-authorities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alias authorities
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#changes-from-the-earlier-nimp-aligned-tables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changes from the earlier NIMP-aligned tables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open points
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="bican-schema-template">BICAN Schema Template</h1>
+<p>Every BICAN metadata schema is one table of <strong>fields</strong>: one row per field, so
+the table works as a complete data dictionary. A field used in several classes
+has one row per class. In the Google Sheet the table is split by columns
+into two tabs: <strong>Fields</strong>, the columns scientists review, and
+<strong>LinkML Fields</strong>, the LinkML names and the identifiers. Row N of one tab is the same
+field as row N of the other.</p>
+<p>Templates, one per tab of the Google Sheet (see <a href="#google-sheet-layout">below</a>):</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Tab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="BICAN_Schema_Template.csv"><code>BICAN_Schema_Template.csv</code></a></td>
+<td>Fields</td>
+</tr>
+<tr>
+<td><a href="BICAN_Proposed_Fields_Template.csv"><code>BICAN_Proposed_Fields_Template.csv</code></a></td>
+<td>Proposed Fields (optional)</td>
+</tr>
+<tr>
+<td><a href="BICAN_Classes_Template.csv"><code>BICAN_Classes_Template.csv</code></a></td>
+<td>Classes</td>
+</tr>
+<tr>
+<td><a href="BICAN_Relations_Template.csv"><code>BICAN_Relations_Template.csv</code></a></td>
+<td>Relations</td>
+</tr>
+<tr>
+<td><a href="BICAN_LinkML_Fields_Template.csv"><code>BICAN_LinkML_Fields_Template.csv</code></a></td>
+<td>LinkML Fields</td>
+</tr>
+<tr>
+<td><a href="BICAN_LinkML_Classes_Template.csv"><code>BICAN_LinkML_Classes_Template.csv</code></a></td>
+<td>LinkML Classes</td>
+</tr>
+<tr>
+<td><a href="BICAN_LinkML_Schema_Template.csv"><code>BICAN_LinkML_Schema_Template.csv</code></a></td>
+<td>LinkML Schema</td>
+</tr>
+<tr>
+<td><a href="BICAN_LinkML_Prefixes_Template.csv"><code>BICAN_LinkML_Prefixes_Template.csv</code></a></td>
+<td>LinkML Prefixes</td>
+</tr>
+<tr>
+<td><a href="BICAN_LinkML_Subsets_Template.csv"><code>BICAN_LinkML_Subsets_Template.csv</code></a></td>
+<td>LinkML Subsets</td>
+</tr>
+<tr>
+<td><a href="BICAN_LinkML_Enums_Template.csv"><code>BICAN_LinkML_Enums_Template.csv</code></a></td>
+<td>LinkML Enums</td>
+</tr>
+</tbody>
+</table>
+<p>Reviewers can skip the tabs whose name starts with <strong>LinkML</strong>. Apart from
+<strong>LinkML Fields</strong>, which also holds each field's identifiers and aliases, they
+are needed only to generate the LinkML model.</p>
+<blockquote>
+<p><strong>Draft.</strong> Agreed in principle with the BICAN metadata team in November 2026;
+the open points are listed at the end.</p>
+</blockquote>
+<h2 id="fields">Fields</h2>
+<p>The tab for scientists who review the schema: what each field means and what
+values it takes. Everything needed only to build the LinkML model, and the
+identifiers that link a field to other resources, are in the
+<a href="#linkml-fields">LinkML Fields</a> tab.</p>
+<p>The descriptions of the columns that the published schemas also have follow the
+BICAN data dictionary of the published schema fields (December 2026), with
+notes added for the template.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+<th>Must be filled?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Record Type</strong></td>
+<td>The kind of record this field is filled in for (e.g. a patched cell, a long-square feature set): a box (purple or orange) in the workflow diagram, or a class of a BICAN LinkML model. It must be listed in the Classes tab.</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>BICAN Field Name</strong></td>
+<td>Name for this metadata field/variable in BICAN.</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>A description of what this field/variable represents. Should be self-explanatory and non-circular.</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Data Type</strong></td>
+<td>The data type of the values for this variable/field: <code>string</code>, <code>integer</code>, <code>float</code>, <code>boolean</code>, <code>date</code>, <code>uri</code>; the name of a controlled vocabulary; or, for a link to another entity, the name of that entity (e.g. <code>StimulusSet</code>).</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Permissible Values</strong></td>
+<td>The set of allowed values for this field, when this is a restricted set: a list of the value labels (separated by <code>\|</code>), or a link to a table with the labels and their descriptions (e.g. a controlled vocabulary in <a href="../Controlled-Vocabularies/"><code>docs/Controlled-Vocabularies/</code></a>).</td>
+<td>if restricted</td>
+</tr>
+<tr>
+<td><strong>Data Example</strong></td>
+<td>One typical example value.</td>
+<td>recommended</td>
+</tr>
+<tr>
+<td><strong>Required</strong></td>
+<td><code>TRUE</code> if this field is required in this data schema/LinkML class (every record must have a value), <code>FALSE</code> if it may be left empty. (Replaces the earlier <code>Nullable</code> column, with the meaning inverted.)</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Recommended</strong></td>
+<td><code>TRUE</code> if a value should be given whenever it is known, even though the field is not required.</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Multivalued</strong></td>
+<td><code>TRUE</code> if one record can hold several values for this field; <code>FALSE</code> (the default, also when empty) otherwise.</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Statistical Variable Type</strong></td>
+<td>The type of this variable/field for statistical analysis purposes: one of <code>continuous</code>, <code>boolean</code>, <code>categorical</code> (discrete), <code>ordinal</code> (ref: https://statsandr.com/blog/variable-types-and-examples/).</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Min Value</strong> / <strong>Max Value</strong></td>
+<td>For quantities, lower / upper limit of values allowed, if applicable (e.g. QC thresholds).</td>
+<td>if applicable</td>
+</tr>
+<tr>
+<td><strong>Unit</strong></td>
+<td>For quantities, units for the values in this field.</td>
+<td>if applicable</td>
+</tr>
+<tr>
+<td><strong>Subsets</strong></td>
+<td>Categories for data usage that include this field, e.g. <code>analysis</code> or <code>acquisition</code>; several separated by <code>\|</code>. Subsets can be flexibly defined based on data modality/pipeline or individual lab usage; each is described in the LinkML Subsets tab.</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Notes</strong></td>
+<td>Anything else a reader should know: open questions, doubts (e.g. a unit inferred from the values), how the field relates to other fields.</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Definition Source</strong></td>
+<td>Where the field's name and definition come from, named specifically: the paper (authors, year, title), document, code or table that was read, e.g. <code>Allen Cell Types Database, Technical White Paper: Electrophysiology (2017)</code>. If the definition was written by the schema authors, say so. Optionally add how confident the definition is.</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Data Source</strong></td>
+<td>Where the values come from in data that was actually seen: the file, and its column when the column's name differs from the field's, e.g. <code>ap_features_20261027.csv</code> or <code>all_mapped.csv, column dandi_file_url</code>. Empty when no data has been seen yet.</td>
+<td>if known</td>
+</tr>
+</tbody>
+</table>
+<p>A schema may add columns of its own, when they carry information specific to
+that schema. They go right after <strong>Subsets</strong> (before <strong>Notes</strong>), and their names
+start with <code>Annotation:</code> (e.g. <code>Annotation: Aggregation</code>). Each becomes an
+annotation of the field in the LinkML model, with the column name after
+<code>Annotation:</code> as its key. Keep the values to a short list, explained in the
+column's description in the second row of the sheet.</p>
+<p><strong>Review columns.</strong> While a schema is reviewed, each reviewer gets a column of
+their own at the end of the Fields tab, named <code>Review: &lt;name&gt;</code> (e.g.
+<code>Review: Pam</code>), for comments on that row. A missing field is proposed in a
+review column on a row of the right record type. Columns whose name starts with
+<code>Review:</code> are not part of the schema: they are dropped when the table is
+published here and when the LinkML model is generated.</p>
+<p><strong>Definition Source</strong> and <strong>Data Source</strong> are kept in the Google Sheet to help
+reviewers check a definition against where it comes from, but they are not
+published in this repository. Only sources that were actually read go there,
+not ones that are expected later.</p>
+<p>The version is recorded per schema, not per field: in the name of the Google
+Sheet (e.g. <code>Patchseq_v0.1</code>) and in the schema's config file in this repository.
+The tab names have no version.</p>
+<h2 id="proposed-fields">Proposed Fields</h2>
+<p>An optional review tab where reviewers propose fields that are missing, or a
+different version of an existing field, without changing the Fields tab (whose
+rows must stay in line with the LinkML Fields tab). One row per proposal;
+reviewers can add rows freely. The schema authors decide on each proposal and
+record it in <strong>Status</strong>; an accepted field is added to the Fields and LinkML
+Fields tabs together. This tab is not published and is not used to build the
+LinkML model.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Proposed by</strong></td>
+<td>The reviewer's name.</td>
+</tr>
+<tr>
+<td><strong>Record Type</strong></td>
+<td>The record type the field belongs to (a class in the Classes tab), or <code>new: &lt;name&gt;</code> for a record type that does not exist yet.</td>
+</tr>
+<tr>
+<td><strong>BICAN Field Name</strong></td>
+<td>The proposed name.</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>What the field means.</td>
+</tr>
+<tr>
+<td><strong>Data Type</strong> / <strong>Unit</strong> / <strong>Required</strong> / <strong>Multivalued</strong></td>
+<td>As in the Fields tab, if known.</td>
+</tr>
+<tr>
+<td><strong>Data Example</strong></td>
+<td>One typical example value.</td>
+</tr>
+<tr>
+<td><strong>Source</strong></td>
+<td>Where the definition comes from (a paper, document, table or code), if known.</td>
+</tr>
+<tr>
+<td><strong>Notes</strong></td>
+<td>Anything else, e.g. which existing field it relates to or replaces.</td>
+</tr>
+<tr>
+<td><strong>Status</strong></td>
+<td>Filled in by the schema authors: accepted, merged into an existing field, or not added, with a short reason.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="linkml-fields">LinkML Fields</h2>
+<p>The rest of each field's description, kept out of the Fields tab so that
+reviewers see only what they need. <strong>Row N of the LinkML Fields tab is the same field
+as row N of the Fields tab</strong>: the two tabs together are the full table of the
+schema. Rows are added, removed or moved in both tabs at once, never in one
+only. <strong>BICAN Field Name</strong> is repeated here so that this can be checked: tools
+that read both tabs stop if the names on a row differ.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+<th>Must be filled?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>BICAN Field Name</strong></td>
+<td>The same name as on this row of the Fields tab, to check that the two tabs line up.</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>LinkML Class</strong></td>
+<td>The entity/class in the LinkML data model with which this field is associated: the <strong>Record Type</strong> of the Fields tab, as named in the model. Defined during data modeling; typically a biological specimen type (e.g. the orange boxes in the workflow diagrams) or a digital asset type. Empty while the field is not in the model yet: such rows are left out of the generated LinkML model.</td>
+<td>when modeled</td>
+</tr>
+<tr>
+<td><strong>LinkML Slot Name</strong></td>
+<td>The attribute name in the LinkML data model that corresponds to this field, <strong>only when it differs</strong> from the <strong>BICAN Field Name</strong> written in <code>snake_case</code> (lowercase, every run of other characters replaced by <code>_</code>; e.g. <code>upstroke_rheo</code> stays <code>upstroke_rheo</code>, <code>Cell prep type</code> becomes <code>cell_prep_type</code>). Empty means that default.</td>
+<td>if different</td>
+</tr>
+<tr>
+<td><strong>LinkML Shared Field</strong></td>
+<td><code>TRUE</code> if the field is defined once and used by several classes (e.g. <code>name</code>, or <code>upstroke</code> measured on different stimuli); <code>FALSE</code> (the default, also when empty) if it belongs to this class only.</td>
+<td>when modeled</td>
+</tr>
+<tr>
+<td><strong>BICAN UUID</strong></td>
+<td>Consortium-wide unique identifier for this metadata field/variable in BICAN. Assigned by BICAN, so it may be empty while a field is still proposed. Once assigned it never changes, even if the field is renamed.</td>
+<td>when assigned</td>
+</tr>
+<tr>
+<td><strong>NHash ID</strong></td>
+<td>Unique NHash identifier for this field at NIMP (<code>PD-…</code>), if applicable.</td>
+<td>if in NIMP</td>
+</tr>
+<tr>
+<td><strong>Aliases</strong></td>
+<td>Name(s) for this field/variable in other schemas, e.g. data repositories or other resources. Each is prefixed with an abbreviated name of the resource it comes from and a colon; several are separated by <code>\|</code>. For example <code>NIMP:bcs_number_of_reads\|AIT:n_reads</code>. In the LinkML model a prefixed alias becomes the field's local name in that resource; an alias without a prefix (a name with no particular source) stays a plain alias. See <a href="#alias-authorities">Alias authorities</a>.</td>
+<td>if any</td>
+</tr>
+<tr>
+<td><strong>Pattern</strong></td>
+<td>A regular expression that every value must match, e.g. <code>^CL:\d{7}$</code>.</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Exact Mappings</strong></td>
+<td>The same field in other models or vocabularies, as CURIEs separated by <code>\|</code>: e.g. its BICAN UUID or NHash ID in another BICAN model (<code>bican:4c0e6380-…\|NIMP:PD-XEMDJF38</code>), or a term such as <code>biolink:symbol</code>.</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Close Mappings</strong></td>
+<td>As Exact Mappings, for fields that mean nearly but not exactly the same.</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Related Mappings</strong></td>
+<td>As Exact Mappings, for fields that are related but differ in meaning (e.g. a broader field).</td>
+<td>optional</td>
+</tr>
+<tr>
+<td><strong>Change</strong></td>
+<td>What changed in this version compared with the previous one: <code>added</code>, <code>changed</code> or <code>deprecated</code>. Empty for unchanged fields; cleared when a new version starts.</td>
+<td>optional</td>
+</tr>
+</tbody>
+</table>
+<p><strong>NIMP columns.</strong> Schemas whose fields are kept at the NIMP Portal (e.g. Donor,
+Library Minimal Metadata) also have these columns, at the end of this tab. They
+are optional and not part of the core template:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NIMP Variable Name</strong></td>
+<td>Name of the field at the NIMP Portal, if applicable.</td>
+</tr>
+<tr>
+<td><strong>NIMP Resource Subgroup</strong></td>
+<td>Resource subgroup to which the field belongs at the NIMP Portal, if applicable. Resource subgroups are subsets defined at NIMP.</td>
+</tr>
+<tr>
+<td><strong>NIMP Display Name</strong></td>
+<td>Display name for the field at the NIMP Portal, if applicable.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="classes">Classes</h2>
+<p>One row per class (data entity) used in the Fields or Relations tab. What is
+needed only for the LinkML model is in the <a href="#linkml-classes">LinkML Classes</a> tab.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Class Name</strong></td>
+<td>Name of the class, as used in the <strong>Record Type</strong> column of the Fields tab.</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>What one record of this class is.</td>
+</tr>
+<tr>
+<td><strong>Parent Class</strong></td>
+<td>The class this one is a kind of, if any.</td>
+</tr>
+<tr>
+<td><strong>Source Model</strong></td>
+<td>The model the class is defined in (this one, or e.g. the Library Generation model it is reused from).</td>
+</tr>
+<tr>
+<td><strong>Notes</strong></td>
+<td>As in the Fields tab.</td>
+</tr>
+<tr>
+<td><strong>Definition Source</strong> / <strong>Data Source</strong></td>
+<td>As in the Fields tab.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="relations">Relations</h2>
+<p>Generic links between entities, used across many classes: e.g. <code>was_derived_from</code>
+(PROV, what a thing was made or computed from), <code>about</code> (what a record
+describes), <code>has_parent</code> or <code>part_of_set</code>. A row with an empty <strong>Class</strong> defines
+the relation itself (unless an imported model defines it, as PROV does
+<code>was_derived_from</code>); the other rows say how each class uses it. Specific links
+(e.g. a feature set's <code>stimulus_set</code>, a cell's <code>part_of_cluster</code>) are not here:
+they are ordinary rows of the Fields tab, with the target class as their
+<strong>Data Type</strong>.</p>
+<p>Schema-specific <code>Annotation:</code> columns can be added here as in the Fields tab
+(after <strong>Description</strong>).</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+<th>Modeling only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Class</strong></td>
+<td>The class the link goes from.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Relation</strong></td>
+<td>The relation, e.g. <code>was_derived_from</code> or <code>about</code>.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Target Class</strong></td>
+<td>The class the link points to; several separated by <code>\|</code>.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Required</strong> / <strong>Recommended</strong> / <strong>Multivalued</strong> / <strong>Subsets</strong></td>
+<td>As in the Fields tab.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Inverse</strong></td>
+<td>For a relation's definition row: the relation that goes the other way, if the model has it (e.g. <code>in_gene_set</code> for <code>has_gene</code>).</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>What the link means for this class (on a definition row: what the relation means).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Exact Mappings</strong></td>
+<td>For a relation's definition row: the same relation in other vocabularies (e.g. <code>IAO:0000136</code>).</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>Notes</strong></td>
+<td>As in the Fields tab.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Definition Source</strong> / <strong>Data Source</strong></td>
+<td>As in the Fields tab.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="linkml-tabs">LinkML tabs</h2>
+<p>Everything else the <a href="https://github.com/brain-bican/models">brain-bican/models</a>
+repository needs to generate the LinkML model from the sheet. Column names are
+plain words; the tool that reads the sheet translates them into LinkML. The
+schema version is not here: it is taken from the name of the sheet.</p>
+<h3 id="linkml-classes">LinkML Classes</h3>
+<p>Only classes that need one of these columns, one row each, matched to the
+Classes tab by <strong>Class Name</strong> (not by row).</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Class Name</strong></td>
+<td>A class listed in the Classes tab.</td>
+</tr>
+<tr>
+<td><strong>Mixins</strong></td>
+<td>Classes whose fields this one also takes, separated by <code>\|</code>.</td>
+</tr>
+<tr>
+<td><strong>Abstract</strong></td>
+<td><code>TRUE</code> if there are no records of this class itself, only of its subclasses; <code>FALSE</code> (the default, also when empty) otherwise.</td>
+</tr>
+<tr>
+<td><strong>Aliases</strong></td>
+<td>Other names of the class, as in the LinkML Fields tab.</td>
+</tr>
+<tr>
+<td><strong>Exact Mappings</strong> / <strong>Close Mappings</strong></td>
+<td>The same (or nearly the same) class in other models or vocabularies, as in the LinkML Fields tab (e.g. <code>NIMP:Donor</code>).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="linkml-schema">LinkML Schema</h3>
+<p>One row describing the model.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Schema Name</strong></td>
+<td>Short name of the model (e.g. <code>patchseq-schema</code>).</td>
+</tr>
+<tr>
+<td><strong>Title</strong></td>
+<td>Its human-readable title (e.g. <code>Patch-seq Schema</code>).</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>What the model describes.</td>
+</tr>
+<tr>
+<td><strong>URI</strong></td>
+<td>The model's identifier (e.g. <code>https://identifiers.org/brain-bican/patchseq-schema</code>).</td>
+</tr>
+<tr>
+<td><strong>Default Prefix</strong></td>
+<td>The prefix of the model's own terms (usually <code>bican</code>).</td>
+</tr>
+<tr>
+<td><strong>Imports</strong></td>
+<td>Models this one builds on, separated by <code>\|</code> (e.g. <code>bican_core\|library_generation</code>).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="linkml-prefixes">LinkML Prefixes</h3>
+<p>One row per prefix used in the model.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Prefix</strong></td>
+<td>The prefix (e.g. <code>bican</code>).</td>
+</tr>
+<tr>
+<td><strong>URI</strong></td>
+<td>What it expands to (e.g. <code>https://identifiers.org/brain-bican/vocab/</code>).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="linkml-subsets">LinkML Subsets</h3>
+<p>One row per subset named in the <strong>Subsets</strong> column of the Fields tab.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Subset</strong></td>
+<td>The subset's name.</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>What fields in it have in common.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="linkml-enums">LinkML Enums</h3>
+<p>Controlled vocabularies defined in this model (enums), one row per value. A row
+with an empty <strong>Value</strong> describes the enum itself. Fields use an enum by giving
+its name as their <strong>Data Type</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Enum</strong></td>
+<td>Name of the enum (e.g. <code>StimulusType</code>).</td>
+</tr>
+<tr>
+<td><strong>Value</strong></td>
+<td>One of its values (e.g. <code>long_square</code>).</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>What the value (or, on the enum's own row, the enum) means.</td>
+</tr>
+</tbody>
+</table>
+<p>An ontology term for a value, if there is one, goes in its description (the
+template has no separate column for it).</p>
+<h2 id="google-sheet-layout">Google Sheet layout</h2>
+<p>Each model has one Google Sheet. The tabs reviewers look at come first, the
+LinkML tabs after them:</p>
+<ol>
+<li><strong>Instructions</strong>: what to review and how, for reviewers.</li>
+<li><strong>Fields</strong>: one row per field.
+   <strong>Proposed Fields</strong> (optional): new fields proposed by reviewers (see
+   <a href="#proposed-fields">Proposed Fields</a>).</li>
+<li><strong>Classes</strong> and <strong>Relations</strong>.</li>
+<li><strong>LinkML Fields</strong>: the other half of the Fields tab, row by row.</li>
+<li><strong>LinkML Classes</strong>, <strong>LinkML Schema</strong>, <strong>LinkML Prefixes</strong>, <strong>LinkML Subsets</strong>
+   and <strong>LinkML Enums</strong> (see <a href="#linkml-tabs">LinkML tabs</a>): needed to generate the
+   LinkML model in <a href="https://github.com/brain-bican/models">brain-bican/models</a>.
+   A tab with nothing in it may be left out.</li>
+</ol>
+<p>Each version is its own sheet, named after the schema and the version (e.g.
+<code>Patchseq_v0.1</code>). A new version starts as a copy of the previous sheet with
+empty review columns; the earlier sheet is left unchanged, so it keeps the
+review comments next to what was reviewed.</p>
+<p>Reviewers edit only their <code>Review:</code> column and the Proposed Fields tab;
+everything else is protected
+(Data → Protect sheets and ranges, protecting each tab except the review
+columns).</p>
+<p><strong>Review links.</strong> The documentation site is not built for a pull request, so the
+review material points to the files in the pull request itself: the Instructions
+tab and the instructions Doc link to the schema README and to this template README
+on the PR branch, which the fetch workflow names <code>sheets-fetch/&lt;schema&gt;</code> (one fixed
+branch per schema, so re-running the workflow updates the same PR and the links keep
+working). These links have to be updated by hand for every new model and every new
+version (new sheet), and once the PR is merged (the branch is then deleted, so the
+links should point to the base branch).</p>
+<p>This repository publishes one Fields/LinkML Fields pair per schema table, joined row
+by row into one table, chosen in the schema's config file under
+<a href="../../config/schemas/"><code>config/schemas/</code></a>. The other tabs are read by the
+models repository.</p>
+<h2 id="schema-readme">Schema README</h2>
+<p>Each schema folder in <code>docs/schemas/&lt;Schema&gt;/</code> has a README, which is the
+schema's page on the documentation site. People write only the top of it; the
+rest is generated (<code>scripts/generate_schema_readme.py</code>, run by the workflows
+whenever the table changes):</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Written by</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Title, status, version, date</td>
+<td>the authors</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Overview</strong></td>
+<td>the authors</td>
+<td>What the schema describes and what it is for, and whether this is a first review or a revision (and what changed). A new schema's README starts with a placeholder here.</td>
+</tr>
+<tr>
+<td><strong>Diagrams</strong></td>
+<td>generated</td>
+<td>The workflow diagrams in <code>entity_process_diagrams/</code> (only the <code>current_*</code> ones, if some are named so; images are shown, PDFs linked; a caption can go in <code>&lt;same name&gt;.txt</code>, whose first line <code># Title</code> sets the title), and the record type diagram <code>figures/record_types.png</code> when the schema has a LinkML model.</td>
+</tr>
+<tr>
+<td><strong>Schema properties</strong></td>
+<td>generated</td>
+<td>One table per record type, with the record type's description from the Classes tab: Property, Type, Required, Description. The other columns stay in the CSV. Record types the schema links to but that are defined in another model are listed at the end.</td>
+</tr>
+<tr>
+<td>Changelog (optional)</td>
+<td>the authors</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="alias-authorities">Alias authorities</h2>
+<p>Prefixes used in the <strong>Aliases</strong> column. Add a row here before using a new one.</p>
+<table>
+<thead>
+<tr>
+<th>Prefix</th>
+<th>Resource</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>NIMP</code></td>
+<td>NIMP terminology (variable names)</td>
+</tr>
+<tr>
+<td><code>AIT</code></td>
+<td>Allen Institute Taxonomy schema</td>
+</tr>
+<tr>
+<td><code>AIBS</code></td>
+<td>Allen Institute data releases (column names in released files); <em>provisional</em></td>
+</tr>
+<tr>
+<td><code>BIL</code></td>
+<td>Brain Image Library</td>
+</tr>
+<tr>
+<td><code>DANDI</code></td>
+<td>DANDI Archive</td>
+</tr>
+<tr>
+<td><code>NeMO</code></td>
+<td>Neuroscience Multi-Omic Archive</td>
+</tr>
+</tbody>
+</table>
+<h2 id="changes-from-the-earlier-nimp-aligned-tables">Changes from the earlier NIMP-aligned tables</h2>
+<ul>
+<li><code>NIMP Variable Name</code> → moved into <strong>Aliases</strong> as <code>NIMP:&lt;name&gt;</code>.</li>
+<li><code>Nullable</code> → <strong>Required</strong>, with values inverted.</li>
+<li><code>NIMP Resource Subgroup</code> and <code>NIMP Display Name</code> → dropped. That information
+  lives in NIMP and can be looked up there through the <strong>NHash ID</strong>.</li>
+<li>Added <strong>Recommended</strong>, <strong>LinkML Shared Field</strong>, <strong>Notes</strong>, <strong>Definition Source</strong>,
+  <strong>Data Source</strong> and <strong>Change</strong>.</li>
+<li><strong>LinkML Slot Name</strong> is filled in only when it differs from the field name.</li>
+<li>Added back from the earlier BICAN tables: <strong>Data Example</strong>, <strong>Multivalued</strong>.
+  <code>Version Number</code> and <code>Version Date</code> are not per field any more; the version
+  belongs to the whole schema.</li>
+<li><code>LinkML Class</code> is called <strong>Record Type</strong> in the Fields tab; the LinkML columns,
+  <strong>BICAN UUID</strong>, <strong>NHash ID</strong>, <strong>Aliases</strong> and <strong>Change</strong> moved to the
+  LinkML Fields tab. In the same way, <strong>Mixins</strong> and <strong>Abstract</strong> moved from the
+  Classes tab to the LinkML Classes tab.</li>
+<li>In the Google Sheet the second row of each tab explains its columns; it is
+  dropped when the table is published, so every row of a published table is a
+  real field.</li>
+</ul>
+<h2 id="open-points">Open points</h2>
+<p>Questions on the data dictionary of the published schemas (December 2026), to
+settle so that the template and the published schemas use the same columns:</p>
+<ul>
+<li><strong>Resource Type or LinkML Class.</strong> It was agreed to rename <strong>Record Type</strong> to
+  <strong>Resource Type</strong> (the NIMP term), optional, for specimen types or digital
+  assets. The data dictionary keeps <strong>LinkML Class</strong>, with that same meaning.
+  Which name do the published schemas use, and is it still a separate column
+  from the LinkML class once a model exists?</li>
+<li><strong>Multivalued</strong> is not among the columns of the published schemas yet (the
+  dictionary itself uses Y/N for it).</li>
+<li><strong>Required or Nullable.</strong> The dictionary has <strong>Required</strong>, but its lists of
+  columns below still say <strong>Nullable</strong>.</li>
+<li><strong>BICAN UUID</strong> is required in the dictionary. Fields still under review have
+  none yet: required only once a schema is published?</li>
+<li><strong>Data Type</strong> examples: "text, integer" in the dictionary, LinkML types
+  (<code>string</code>, <code>integer</code>, …) here. Agree on one list.</li>
+<li>Booleans: <code>TRUE</code>/<code>FALSE</code> everywhere, or Y/N in some columns?</li>
+<li><strong>Permissible Values</strong>: the review-template copy of the dictionary renames
+  it "Permissible Values - VALUE SET". Rename the column to <strong>Value Set</strong> (the
+  NIMP term), or only say in the description that it may name a value set?</li>
+<li>
+<p>Columns only in this template: <strong>Data Example</strong>, <strong>Recommended</strong>,
+  <strong>Multivalued</strong>, <strong>Notes</strong>, and (not published) <strong>Definition Source</strong>,
+  <strong>Data Source</strong>, <strong>LinkML Shared Field</strong>, <strong>Change</strong>. Which should the
+  published schemas have too?</p>
+</li>
+<li>
+<p>Whether <strong>Record Type</strong> should link to the model or diagram it comes from.
+  Record Type and LinkML Class hold the same name for now. Readable names
+  (e.g. <code>Patched cell</code>) are left out until it is clear where they would be kept;
+  the natural place is the class <code>title</code> in LinkML.</p>
+</li>
+<li>Joining the two tabs by row number is simple but fragile (a sort or an insert
+  in one tab only breaks it). If that becomes a problem, add a key column to
+  both tabs.</li>
+<li>Final list of alias authorities, in particular the prefix for Allen data
+  releases (<code>AIBS</code> is a placeholder).</li>
+<li><strong>BICAN Field Name</strong> for fields that have no established human-readable name
+  (e.g. Patch-seq features such as <code>peak_deltav_5th_adapt_ratio</code>): the LinkML slot
+  name is used for now. Keep that, or write readable names?</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
